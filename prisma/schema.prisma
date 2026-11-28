@@ -362,6 +362,11 @@ model InventoryItem {
   productVariant ProductVariant? @relation(fields: [productVariantId], references: [id])
   defaultUnit    Unit?           @relation(fields: [defaultUnitId], references: [id])
   inventoryLots  InventoryLot[]
+
+  // SQLite no indexa llaves foráneas: búsquedas por materia prima / variante
+  // (consumo FIFO, entrega de pedidos) recorrían la tabla completa.
+  @@index([rawMaterialId])
+  @@index([productVariantId])
 }
 
 model InventoryLot {
@@ -377,6 +382,9 @@ model InventoryLot {
   unit               Unit?               @relation(fields: [unitId], references: [id])
   stepMaterialUsages StepMaterialUsage[]
   inventoryMovements InventoryMovement[]
+
+  // Detalle de ítem y consumo FIFO filtran lotes por ítem ordenando por fecha de ingreso.
+  @@index([inventoryItemId, receivedAt])
 }
 
 model InventoryMovement {
@@ -397,6 +405,12 @@ model InventoryMovement {
   relatedStepExecution StepExecution? @relation(fields: [relatedStepExecutionId], references: [id])
   relatedProcessRun    ProcessRun?    @relation(fields: [relatedProcessRunId], references: [id])
   relatedOrder         Order?         @relation(fields: [relatedOrderId], references: [id])
+
+  // Cuello de botella SQA (lot_movements): `WHERE inventoryLotId = ? ORDER BY movedAt DESC`
+  // hacía SCAN de toda la tabla + B-tree temporal. El índice compuesto resuelve filtro y orden.
+  @@index([inventoryLotId, movedAt])
+  @@index([relatedOrderId])
+  @@index([relatedProcessRunId])
 }
 
 model Order {
