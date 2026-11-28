@@ -1,0 +1,5 @@
+inventory/lots/777/movements     avg(10)=70.4 ms
+inventory/lots/15000/movements   avg(10)=56.5 ms
+inventory/items/25               avg(10)=38.5 ms
+orders                           avg(10)=28.5 ms
+products                         avg(10)=2.7 ms

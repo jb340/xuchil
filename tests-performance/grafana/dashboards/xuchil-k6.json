@@ -469,7 +469,7 @@
         "x": 0,
         "y": 13,
         "w": 12,
-        "h": 9
+        "h": 12
       },
       "targets": [
         {
@@ -538,7 +538,7 @@
         "x": 12,
         "y": 13,
         "w": 12,
-        "h": 9
+        "h": 12
       },
       "targets": [
         {
@@ -616,7 +616,7 @@
       },
       "gridPos": {
         "x": 0,
-        "y": 22,
+        "y": 25,
         "w": 12,
         "h": 8
       },
@@ -685,7 +685,7 @@
       },
       "gridPos": {
         "x": 12,
-        "y": 22,
+        "y": 25,
         "w": 12,
         "h": 8
       },
@@ -695,7 +695,7 @@
             "type": "influxdb",
             "uid": "telegrafinflux"
           },
-          "query": "SELECT mean(\"usage\") - mean(\"cache\") FROM \"docker_container_mem\" WHERE \"container_name\" = 'xuchil-app' AND $timeFilter GROUP BY time(4s) fill(null)",
+          "query": "SELECT mean(\"usage\") FROM \"docker_container_mem\" WHERE \"container_name\" = 'xuchil-app' AND $timeFilter GROUP BY time(4s) fill(null)",
           "rawQuery": true,
           "resultFormat": "time_series",
           "alias": "RSS app",

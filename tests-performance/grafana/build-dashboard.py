@@ -49,17 +49,17 @@ panels = [
     ], 12, 4, 12, 9, "ms", thresholds=SLA, desc="Línea roja: umbral de aceptación P95 < 500 ms"),
     panel("P95 por endpoint (ms)", [
         (f'SELECT percentile("value", 95) FROM "http_req_duration" WHERE {TF} AND "name" != \'login\' GROUP BY time(10s), "name" fill(null)', "$tag_name"),
-    ], 0, 13, 12, 9, "ms", thresholds=SLA),
+    ], 0, 13, 12, 12, "ms", thresholds=SLA),
     panel("Tasa de error HTTP (%) y respuestas por código", [
         (f'SELECT mean("value")*100 FROM "non_2xx_rate" WHERE {TF} GROUP BY time(5s) fill(null)', "Error %"),
         (f'SELECT count("value")/5 FROM "http_reqs" WHERE {TF} GROUP BY time(5s), "status" fill(0)', "HTTP $tag_status (req/s)"),
-    ], 12, 13, 12, 9, "short", thresholds=ERR),
+    ], 12, 13, 12, 12, "short", thresholds=ERR),
     panel("CPU del contenedor app (%) — límite 1 vCPU = 100 %", [
         ('SELECT mean("usage_percent") FROM "docker_container_cpu" WHERE "container_name" = \'xuchil-app\' AND "cpu" = \'cpu-total\' AND $timeFilter GROUP BY time(4s) fill(null)', "CPU app %"),
-    ], 0, 22, 12, 8, "percent", ds=TG, thresholds=[{"color": "green", "value": None}, {"color": "orange", "value": 85}]),
+    ], 0, 25, 12, 8, "percent", ds=TG, thresholds=[{"color": "green", "value": None}, {"color": "orange", "value": 85}]),
     panel("Memoria del contenedor app", [
-        ('SELECT mean("usage") - mean("cache") FROM "docker_container_mem" WHERE "container_name" = \'xuchil-app\' AND $timeFilter GROUP BY time(4s) fill(null)', "RSS app"),
-    ], 12, 22, 12, 8, "bytes", ds=TG),
+        ('SELECT mean("usage") FROM "docker_container_mem" WHERE "container_name" = \'xuchil-app\' AND $timeFilter GROUP BY time(4s) fill(null)', "RSS app"),
+    ], 12, 25, 12, 8, "bytes", ds=TG),
 ]
 
 dash = {

@@ -1,0 +1,61 @@
+{
+  "testid": "stress-after",
+  "stages": [
+    {
+      "escalon": "0→50",
+      "vus_max": 49,
+      "peticiones": 2746,
+      "R_req_s": 45.8,
+      "p95_ms": 214,
+      "error_pct": 0
+    },
+    {
+      "escalon": "50→100",
+      "vus_max": 101,
+      "peticiones": 4613,
+      "R_req_s": 76.9,
+      "p95_ms": 1072,
+      "error_pct": 0
+    },
+    {
+      "escalon": "100→200",
+      "vus_max": 199,
+      "peticiones": 4334,
+      "R_req_s": 72.2,
+      "p95_ms": 2688,
+      "error_pct": 0
+    },
+    {
+      "escalon": "200→300",
+      "vus_max": 299,
+      "peticiones": 4368,
+      "R_req_s": 72.8,
+      "p95_ms": 4010,
+      "error_pct": 0
+    },
+    {
+      "escalon": "300→400",
+      "vus_max": 399,
+      "peticiones": 4609,
+      "R_req_s": 67,
+      "p95_ms": 5001,
+      "error_pct": 12.8
+    },
+    {
+      "escalon": "400→0",
+      "vus_max": 400,
+      "peticiones": 2192,
+      "R_req_s": 60.9,
+      "p95_ms": 5001,
+      "error_pct": 16.7
+    }
+  ],
+  "breaking_point": {
+    "escalon": "50→100",
+    "vus_max": 101,
+    "peticiones": 4613,
+    "R_req_s": 76.9,
+    "p95_ms": 1072,
+    "error_pct": 0
+  }
+}

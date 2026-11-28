@@ -149,7 +149,7 @@ describe("proxy.ts (middleware de autorización)", () => {
     delete process.env.CORS_ALLOWED_ORIGINS;
   });
   it("M7 · HALLAZGO SEC-01: el proxy no consulta isActive — un token de usuario desactivado sigue pasando", async () => {
-    // El middleware solo verifica la firma; los 20 endpoints que no invocan verifySession()
+    // El middleware solo verifica la firma; las 22 operaciones que no invocan verifySession()
     // (p. ej. /api/orders, /api/inventory/*) quedan accesibles hasta que el JWT expire (48 h).
     const t = await session.encrypt({ authUserId: 99, workerId: 99, isAdmin: false }, new Date(Date.now() + 60_000));
     expect((await proxy(req("/api/orders", t))).headers.get("x-middleware-next")).toBe("1");
