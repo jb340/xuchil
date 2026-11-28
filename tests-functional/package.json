@@ -1,0 +1,16 @@
+{
+  "name": "xuchil-tests-functional",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:unit": "vitest run --coverage",
+    "test:smoke": "node smoke/smoke-test.mjs",
+    "test:api": "newman run postman/xuchil-api.postman_collection.json -e postman/xuchil-local.postman_environment.json -r cli,json,htmlextra --reporter-json-export reports/newman-report.json --reporter-htmlextra-export reports/newman-report.html"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "3.2.4",
+    "vitest": "3.2.4",
+    "newman": "6.2.1",
+    "newman-reporter-htmlextra": "1.23.1"
+  }
+}

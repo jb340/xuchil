@@ -1,0 +1,10 @@
+┌─────────┬────────────────────────────────────────────────────────┬──────┬───────┐
+│ (index) │ name                                                   │ ok   │ ms    │
+├─────────┼────────────────────────────────────────────────────────┼──────┼───────┤
+│ 0       │ 'GET /api/health → 200, BD ok, secreto configurado'    │ true │ 11.8  │
+│ 1       │ 'GET /api/orders sin sesión → 401 (middleware activo)' │ true │ 5.7   │
+│ 2       │ 'POST /api/auth/login → 200 + cookie de sesión'        │ true │ 174.7 │
+│ 3       │ 'GET /api/units autenticado → 200 y arreglo no vacío'  │ true │ 13.4  │
+│ 4       │ 'GET /api/users/me autenticado → 200'                  │ true │ 28.3  │
+└─────────┴────────────────────────────────────────────────────────┴──────┴───────┘
+SMOKE OK (5/5)

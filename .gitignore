@@ -44,3 +44,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 prisma/dev.db*
+
+# SQA audit (portafolio)
+node_modules/
+prisma/perf.db*
+tests-functional/reports/coverage/*
+!tests-functional/reports/coverage/coverage-summary.json

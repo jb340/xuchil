@@ -1,0 +1,93 @@
+# Infraestructura de pruebas de rendimiento y observabilidad de Xuchil
+#   app       → backend Next.js (build de producción) limitado a 1 vCPU / 1 GiB
+#   influxdb  → series de tiempo (BD "k6" para tráfico, BD "telegraf" para recursos)
+#   telegraf  → CPU / memoria / red / bloques del contenedor de la app (vía Docker API)
+#   grafana   → dashboard provisionado (http://localhost:3001, acceso anónimo de lectura)
+#   renderer  → exporta paneles de Grafana a PNG para el reporte
+#   k6        → generador de carga (perfil "k6": se ejecuta bajo demanda con `run`)
+#
+# Uso (ver README §4):
+#   docker compose up -d app influxdb telegraf grafana renderer
+#   docker compose run --rm -e TEST_ID=load-before k6 run /scripts/load_test.js
+name: xuchil-perf
+
+services:
+  app:
+    image: node:24-bookworm
+    container_name: xuchil-app
+    working_dir: /app
+    command: ["node_modules/.bin/next", "start", "-p", "3000"]
+    volumes:
+      - ../:/app
+    env_file: ../.env
+    environment:
+      DATABASE_URL: "file:./perf.db"
+      NODE_ENV: production
+    ports: ["3000:3000"]
+    cpus: 1.0
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  influxdb:
+    image: influxdb:1.8
+    container_name: xuchil-influxdb
+    environment:
+      INFLUXDB_DB: k6
+      INFLUXDB_HTTP_MAX_BODY_SIZE: "0"
+    ports: ["8086:8086"]
+    volumes:
+      - influx-data:/var/lib/influxdb
+
+  telegraf:
+    image: telegraf:1.32
+    container_name: xuchil-telegraf
+    user: "0:0"          # lectura del socket de Docker
+    entrypoint: ["telegraf"]   # evita el setpriv del entrypoint oficial (que descarta root)
+    volumes:
+      - ./telegraf/telegraf.conf:/etc/telegraf/telegraf.conf:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    depends_on: [influxdb]
+
+  grafana:
+    image: grafana/grafana:11.3.0
+    container_name: xuchil-grafana
+    ports: ["3001:3000"]
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Admin
+      GF_AUTH_DISABLE_LOGIN_FORM: "true"
+      GF_RENDERING_SERVER_URL: http://renderer:8081/render
+      GF_RENDERING_CALLBACK_URL: http://grafana:3000/
+      GF_LOG_FILTERS: rendering:debug
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on: [influxdb, renderer]
+
+  renderer:
+    image: grafana/grafana-image-renderer:3.11.6
+    container_name: xuchil-renderer
+
+  k6:
+    image: grafana/k6:0.54.0
+    profiles: ["k6"]
+    volumes:
+      - ./k6:/scripts:ro
+      - ./results:/results
+    environment:
+      K6_OUT: influxdb=http://influxdb:8086/k6
+      BASE_URL: http://app:3000
+      LOT_MIN: ${LOT_MIN:-1}
+      LOT_MAX: ${LOT_MAX:-20000}
+      ITEM_MIN: ${ITEM_MIN:-1}
+      ITEM_MAX: ${ITEM_MAX:-19}
+    depends_on:
+      app: { condition: service_healthy }
+      influxdb: { condition: service_started }
+
+volumes:
+  influx-data:

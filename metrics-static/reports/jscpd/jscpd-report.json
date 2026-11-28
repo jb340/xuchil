@@ -1,0 +1,4845 @@
+{
+  "statistics": {
+    "detectionDate": "2026-11-28T20:24:33.664Z",
+    "formats": {
+      "javascript": {
+        "sources": {
+          "../src/app/process-control/new-production/[productId]/[variantId]/results/page.tsx": {
+            "lines": 224,
+            "tokens": 1868,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/[productId]/[variantId]/[stepId]/page.tsx": {
+            "lines": 225,
+            "tokens": 2131,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/[productId]/[variantId]/page.tsx": {
+            "lines": 45,
+            "tokens": 458,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/[orderId]/edit/page.tsx": {
+            "lines": 165,
+            "tokens": 1367,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 101,
+            "duplicatedTokens": 909,
+            "percentage": 61.21,
+            "percentageTokens": 66.5,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/[productId]/page.tsx": {
+            "lines": 7,
+            "tokens": 70,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/new-order/page.tsx": {
+            "lines": 119,
+            "tokens": 1056,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 101,
+            "duplicatedTokens": 909,
+            "percentage": 84.87,
+            "percentageTokens": 86.08,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/[orderId]/page.tsx": {
+            "lines": 166,
+            "tokens": 1573,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 32,
+            "duplicatedTokens": 352,
+            "percentage": 19.28,
+            "percentageTokens": 22.38,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/details/[id]/page.tsx": {
+            "lines": 81,
+            "tokens": 802,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/templates/page.tsx": {
+            "lines": 440,
+            "tokens": 4374,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 23,
+            "duplicatedTokens": 208,
+            "percentage": 5.23,
+            "percentageTokens": 4.76,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/pending-tasks/page.tsx": {
+            "lines": 23,
+            "tokens": 260,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/page.tsx": {
+            "lines": 7,
+            "tokens": 66,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-process/page.tsx": {
+            "lines": 403,
+            "tokens": 3264,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 47,
+            "duplicatedTokens": 391,
+            "percentage": 11.66,
+            "percentageTokens": 11.98,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/page.tsx": {
+            "lines": 82,
+            "tokens": 624,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/calendar/page.tsx": {
+            "lines": 165,
+            "tokens": 1401,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/logbook/detail-process/page.tsx": {
+            "lines": 261,
+            "tokens": 2780,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 23,
+            "duplicatedTokens": 211,
+            "percentage": 8.81,
+            "percentageTokens": 7.59,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/raw/page.tsx": {
+            "lines": 45,
+            "tokens": 359,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 43,
+            "duplicatedTokens": 337,
+            "percentage": 95.56,
+            "percentageTokens": 93.87,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/products/page.tsx": {
+            "lines": 45,
+            "tokens": 357,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 43,
+            "duplicatedTokens": 337,
+            "percentage": 95.56,
+            "percentageTokens": 94.4,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/new-raw-material/page.tsx": {
+            "lines": 145,
+            "tokens": 1288,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 86,
+            "duplicatedTokens": 870,
+            "percentage": 59.31,
+            "percentageTokens": 67.55,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/new-product/page.tsx": {
+            "lines": 169,
+            "tokens": 1537,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 92,
+            "duplicatedTokens": 711,
+            "percentage": 54.44,
+            "percentageTokens": 46.26,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/new-base-product/page.tsx": {
+            "lines": 182,
+            "tokens": 1558,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 109,
+            "duplicatedTokens": 1008,
+            "percentage": 59.89,
+            "percentageTokens": 64.7,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/user/page.tsx": {
+            "lines": 96,
+            "tokens": 796,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/page.tsx": {
+            "lines": 62,
+            "tokens": 521,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/layout.tsx": {
+            "lines": 0,
+            "tokens": 5,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/login/page.tsx": {
+            "lines": 37,
+            "tokens": 272,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/logbook/page.tsx": {
+            "lines": 84,
+            "tokens": 790,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 23,
+            "duplicatedTokens": 211,
+            "percentage": 27.38,
+            "percentageTokens": 26.71,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/layout.tsx": {
+            "lines": 0,
+            "tokens": 5,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/edit_user/page.tsx": {
+            "lines": 143,
+            "tokens": 1037,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 33,
+            "duplicatedTokens": 228,
+            "percentage": 23.08,
+            "percentageTokens": 21.99,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/create_user/page.tsx": {
+            "lines": 577,
+            "tokens": 4717,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 36,
+            "duplicatedTokens": 362,
+            "percentage": 6.24,
+            "percentageTokens": 7.67,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/UnitField2.tsx": {
+            "lines": 8,
+            "tokens": 79,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/UnitField.tsx": {
+            "lines": 10,
+            "tokens": 83,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/TextField.tsx": {
+            "lines": 8,
+            "tokens": 80,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/StepRow.tsx": {
+            "lines": 73,
+            "tokens": 633,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/QuantityPicker.tsx": {
+            "lines": 20,
+            "tokens": 188,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ProductPicker.tsx": {
+            "lines": 43,
+            "tokens": 420,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ProductCard.tsx": {
+            "lines": 13,
+            "tokens": 185,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/PendingTaskCard.tsx": {
+            "lines": 24,
+            "tokens": 257,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/OrderedProducts.tsx": {
+            "lines": 13,
+            "tokens": 142,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/OrderPicker.tsx": {
+            "lines": 32,
+            "tokens": 240,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/OrderCard.tsx": {
+            "lines": 53,
+            "tokens": 547,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Modal.tsx": {
+            "lines": 53,
+            "tokens": 321,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ImageCard.tsx": {
+            "lines": 4,
+            "tokens": 62,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/HeaderXuchil.tsx": {
+            "lines": 6,
+            "tokens": 42,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/HeaderNavigator.tsx": {
+            "lines": 10,
+            "tokens": 123,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/FilterButton.tsx": {
+            "lines": 210,
+            "tokens": 2020,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DynamicTable.tsx": {
+            "lines": 41,
+            "tokens": 423,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DeliveryType.tsx": {
+            "lines": 28,
+            "tokens": 253,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DeleteModal.tsx": {
+            "lines": 11,
+            "tokens": 107,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DatePicker.tsx": {
+            "lines": 39,
+            "tokens": 266,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Chronometer.tsx": {
+            "lines": 42,
+            "tokens": 365,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Card.tsx": {
+            "lines": 0,
+            "tokens": 5,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Button.tsx": {
+            "lines": 0,
+            "tokens": 23,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/BottomTabBar.tsx": {
+            "lines": 12,
+            "tokens": 120,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/BottomButton.tsx": {
+            "lines": 1,
+            "tokens": 34,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/AppBar.tsx": {
+            "lines": 24,
+            "tokens": 148,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ActiveTaskItem.tsx": {
+            "lines": 54,
+            "tokens": 453,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/ClientLayout.tsx": {
+            "lines": 0,
+            "tokens": 14,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 4830,
+          "tokens": 42969,
+          "sources": 56,
+          "clones": 12,
+          "duplicatedLines": 396,
+          "duplicatedTokens": 3522,
+          "percentage": 8.2,
+          "percentageTokens": 8.2,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "tsx": {
+        "sources": {
+          "../src/app/process-control/new-production/[productId]/[variantId]/results/page.tsx": {
+            "lines": 610,
+            "tokens": 5691,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 62,
+            "duplicatedTokens": 624,
+            "percentage": 10.16,
+            "percentageTokens": 10.96,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/[productId]/[variantId]/[stepId]/page.tsx": {
+            "lines": 653,
+            "tokens": 6804,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/[productId]/[variantId]/page.tsx": {
+            "lines": 151,
+            "tokens": 1360,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/[orderId]/edit/page.tsx": {
+            "lines": 450,
+            "tokens": 4277,
+            "sources": 1,
+            "clones": 10,
+            "duplicatedLines": 260,
+            "duplicatedTokens": 2480,
+            "percentage": 57.78,
+            "percentageTokens": 57.98,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/[productId]/page.tsx": {
+            "lines": 63,
+            "tokens": 550,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/new-order/page.tsx": {
+            "lines": 322,
+            "tokens": 3042,
+            "sources": 1,
+            "clones": 9,
+            "duplicatedLines": 240,
+            "duplicatedTokens": 2286,
+            "percentage": 74.53,
+            "percentageTokens": 75.15,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/[orderId]/page.tsx": {
+            "lines": 248,
+            "tokens": 2330,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 44,
+            "duplicatedTokens": 403,
+            "percentage": 17.74,
+            "percentageTokens": 17.3,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/details/[id]/page.tsx": {
+            "lines": 282,
+            "tokens": 2961,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/templates/page.tsx": {
+            "lines": 863,
+            "tokens": 8932,
+            "sources": 1,
+            "clones": 8,
+            "duplicatedLines": 139,
+            "duplicatedTokens": 1416,
+            "percentage": 16.11,
+            "percentageTokens": 15.85,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/pending-tasks/page.tsx": {
+            "lines": 124,
+            "tokens": 1300,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 17,
+            "duplicatedTokens": 232,
+            "percentage": 13.71,
+            "percentageTokens": 17.85,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-production/page.tsx": {
+            "lines": 107,
+            "tokens": 842,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/new-process/page.tsx": {
+            "lines": 847,
+            "tokens": 7297,
+            "sources": 1,
+            "clones": 10,
+            "duplicatedLines": 160,
+            "duplicatedTokens": 1619,
+            "percentage": 18.89,
+            "percentageTokens": 22.19,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/deliveries/page.tsx": {
+            "lines": 221,
+            "tokens": 2244,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/calendar/page.tsx": {
+            "lines": 311,
+            "tokens": 3044,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 14,
+            "duplicatedTokens": 224,
+            "percentage": 4.5,
+            "percentageTokens": 7.36,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/logbook/detail-process/page.tsx": {
+            "lines": 327,
+            "tokens": 3475,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 19,
+            "duplicatedTokens": 278,
+            "percentage": 5.81,
+            "percentageTokens": 8,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/raw/page.tsx": {
+            "lines": 183,
+            "tokens": 1761,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 91,
+            "duplicatedTokens": 845,
+            "percentage": 49.73,
+            "percentageTokens": 47.98,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/products/page.tsx": {
+            "lines": 149,
+            "tokens": 1412,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 91,
+            "duplicatedTokens": 845,
+            "percentage": 61.07,
+            "percentageTokens": 59.84,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/new-raw-material/page.tsx": {
+            "lines": 319,
+            "tokens": 2714,
+            "sources": 1,
+            "clones": 5,
+            "duplicatedLines": 96,
+            "duplicatedTokens": 866,
+            "percentage": 30.09,
+            "percentageTokens": 31.91,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/new-product/page.tsx": {
+            "lines": 307,
+            "tokens": 2870,
+            "sources": 1,
+            "clones": 5,
+            "duplicatedLines": 98,
+            "duplicatedTokens": 763,
+            "percentage": 31.92,
+            "percentageTokens": 26.59,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/new-base-product/page.tsx": {
+            "lines": 369,
+            "tokens": 3338,
+            "sources": 1,
+            "clones": 5,
+            "duplicatedLines": 80,
+            "duplicatedTokens": 718,
+            "percentage": 21.68,
+            "percentageTokens": 21.51,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/user/page.tsx": {
+            "lines": 178,
+            "tokens": 1537,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 16,
+            "duplicatedTokens": 124,
+            "percentage": 8.99,
+            "percentageTokens": 8.07,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/process-control/page.tsx": {
+            "lines": 166,
+            "tokens": 1534,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 17,
+            "duplicatedTokens": 232,
+            "percentage": 10.24,
+            "percentageTokens": 15.12,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/page.tsx": {
+            "lines": 4,
+            "tokens": 33,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/orders/layout.tsx": {
+            "lines": 11,
+            "tokens": 98,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/login/page.tsx": {
+            "lines": 84,
+            "tokens": 610,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/logbook/page.tsx": {
+            "lines": 297,
+            "tokens": 3183,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 19,
+            "duplicatedTokens": 278,
+            "percentage": 6.4,
+            "percentageTokens": 8.73,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/page.tsx": {
+            "lines": 4,
+            "tokens": 33,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/inventory/layout.tsx": {
+            "lines": 11,
+            "tokens": 98,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/edit_user/page.tsx": {
+            "lines": 331,
+            "tokens": 2646,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 16,
+            "duplicatedTokens": 124,
+            "percentage": 4.83,
+            "percentageTokens": 4.69,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/create_user/page.tsx": {
+            "lines": 907,
+            "tokens": 7654,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 18,
+            "duplicatedTokens": 160,
+            "percentage": 1.98,
+            "percentageTokens": 2.09,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/UnitField2.tsx": {
+            "lines": 30,
+            "tokens": 240,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/UnitField.tsx": {
+            "lines": 42,
+            "tokens": 297,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/TextField.tsx": {
+            "lines": 52,
+            "tokens": 403,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/StepRow.tsx": {
+            "lines": 143,
+            "tokens": 1299,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/QuantityPicker.tsx": {
+            "lines": 53,
+            "tokens": 443,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ProductPicker.tsx": {
+            "lines": 83,
+            "tokens": 766,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ProductCard.tsx": {
+            "lines": 40,
+            "tokens": 361,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/PendingTaskCard.tsx": {
+            "lines": 53,
+            "tokens": 449,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/OrderedProducts.tsx": {
+            "lines": 95,
+            "tokens": 943,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/OrderPicker.tsx": {
+            "lines": 83,
+            "tokens": 657,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/OrderCard.tsx": {
+            "lines": 89,
+            "tokens": 851,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 15,
+            "duplicatedTokens": 105,
+            "percentage": 16.85,
+            "percentageTokens": 12.34,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Modal.tsx": {
+            "lines": 103,
+            "tokens": 666,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ImageCard.tsx": {
+            "lines": 36,
+            "tokens": 266,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/HeaderXuchil.tsx": {
+            "lines": 18,
+            "tokens": 120,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/HeaderNavigator.tsx": {
+            "lines": 43,
+            "tokens": 308,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/FilterButton.tsx": {
+            "lines": 257,
+            "tokens": 2379,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DynamicTable.tsx": {
+            "lines": 95,
+            "tokens": 817,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DeliveryType.tsx": {
+            "lines": 87,
+            "tokens": 779,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DeleteModal.tsx": {
+            "lines": 36,
+            "tokens": 255,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/DatePicker.tsx": {
+            "lines": 77,
+            "tokens": 579,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Chronometer.tsx": {
+            "lines": 114,
+            "tokens": 1139,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Card.tsx": {
+            "lines": 11,
+            "tokens": 94,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/Button.tsx": {
+            "lines": 17,
+            "tokens": 200,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/BottomTabBar.tsx": {
+            "lines": 35,
+            "tokens": 383,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/BottomButton.tsx": {
+            "lines": 20,
+            "tokens": 172,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/AppBar.tsx": {
+            "lines": 41,
+            "tokens": 274,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/components/ActiveTaskItem.tsx": {
+            "lines": 154,
+            "tokens": 1362,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/page.tsx": {
+            "lines": 4,
+            "tokens": 33,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/not-found.tsx": {
+            "lines": 6,
+            "tokens": 41,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/layout.tsx": {
+            "lines": 29,
+            "tokens": 212,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/ClientLayout.tsx": {
+            "lines": 22,
+            "tokens": 180,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 10867,
+          "tokens": 100638,
+          "sources": 61,
+          "clones": 40,
+          "duplicatedLines": 756,
+          "duplicatedTokens": 7311,
+          "percentage": 6.96,
+          "percentageTokens": 7.26,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "typescript": {
+        "sources": {
+          "../src/app/api/inventory/lots/[id]/movements/route.ts": {
+            "lines": 22,
+            "tokens": 223,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/inventory/items/[id]/restock/route.ts": {
+            "lines": 91,
+            "tokens": 905,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 30,
+            "duplicatedTokens": 334,
+            "percentage": 32.97,
+            "percentageTokens": 36.91,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/templates/[id]/steps/route.ts": {
+            "lines": 61,
+            "tokens": 651,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 11,
+            "duplicatedTokens": 116,
+            "percentage": 18.03,
+            "percentageTokens": 17.82,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/step-executions/[stepId]/[action]/route.ts": {
+            "lines": 274,
+            "tokens": 2892,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 10,
+            "duplicatedTokens": 83,
+            "percentage": 3.65,
+            "percentageTokens": 2.87,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-runs/[id]/reserve/route.ts": {
+            "lines": 102,
+            "tokens": 1013,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 20,
+            "duplicatedTokens": 179,
+            "percentage": 19.61,
+            "percentageTokens": 17.67,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-runs/[id]/release/route.ts": {
+            "lines": 32,
+            "tokens": 342,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 9,
+            "duplicatedTokens": 86,
+            "percentage": 28.13,
+            "percentageTokens": 25.15,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-runs/[id]/finish/route.ts": {
+            "lines": 181,
+            "tokens": 1577,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 11,
+            "duplicatedTokens": 93,
+            "percentage": 6.08,
+            "percentageTokens": 5.9,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/orders/[id]/status/route.ts": {
+            "lines": 188,
+            "tokens": 1786,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 10,
+            "duplicatedTokens": 83,
+            "percentage": 5.32,
+            "percentageTokens": 4.65,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/logbook/tasks/[id]/route.ts": {
+            "lines": 33,
+            "tokens": 393,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/logbook/process-runs/[id]/route.ts": {
+            "lines": 46,
+            "tokens": 542,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 5,
+            "duplicatedTokens": 84,
+            "percentage": 10.87,
+            "percentageTokens": 15.5,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/inventory/items/[id]/route.ts": {
+            "lines": 42,
+            "tokens": 324,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/users/me/route.ts": {
+            "lines": 50,
+            "tokens": 508,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/users/[id]/route.ts": {
+            "lines": 125,
+            "tokens": 1063,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 70,
+            "duplicatedTokens": 536,
+            "percentage": 56,
+            "percentageTokens": 50.42,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/template-steps/[id]/route.ts": {
+            "lines": 97,
+            "tokens": 1007,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 28,
+            "duplicatedTokens": 314,
+            "percentage": 28.87,
+            "percentageTokens": 31.18,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/raw-materials/next-code/route.ts": {
+            "lines": 43,
+            "tokens": 439,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/raw-materials/availability/route.ts": {
+            "lines": 20,
+            "tokens": 232,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/products/next-sku/route.ts": {
+            "lines": 68,
+            "tokens": 721,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-templates/create-with-steps/route.ts": {
+            "lines": 80,
+            "tokens": 770,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-templates/[id]/route.ts": {
+            "lines": 69,
+            "tokens": 660,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 9,
+            "duplicatedTokens": 96,
+            "percentage": 13.04,
+            "percentageTokens": 14.55,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-runs/pending/route.ts": {
+            "lines": 42,
+            "tokens": 336,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-runs/[id]/route.ts": {
+            "lines": 33,
+            "tokens": 292,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/orders/[id]/route.ts": {
+            "lines": 105,
+            "tokens": 1080,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 5,
+            "duplicatedTokens": 84,
+            "percentage": 4.76,
+            "percentageTokens": 7.78,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/logbook/process-runs/route.ts": {
+            "lines": 74,
+            "tokens": 744,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 9,
+            "duplicatedTokens": 92,
+            "percentage": 12.16,
+            "percentageTokens": 12.37,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/logbook/my-tasks/route.ts": {
+            "lines": 61,
+            "tokens": 580,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 9,
+            "duplicatedTokens": 92,
+            "percentage": 14.75,
+            "percentageTokens": 15.86,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/inventory/summary/route.ts": {
+            "lines": 38,
+            "tokens": 289,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/inventory/adjustments/route.ts": {
+            "lines": 41,
+            "tokens": 377,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/auth/logout/route.ts": {
+            "lines": 11,
+            "tokens": 109,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/auth/login/route.ts": {
+            "lines": 62,
+            "tokens": 516,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/users/route.ts": {
+            "lines": 244,
+            "tokens": 2342,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 14,
+            "duplicatedTokens": 172,
+            "percentage": 5.74,
+            "percentageTokens": 7.34,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/upload/route.ts": {
+            "lines": 23,
+            "tokens": 310,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/units/route.ts": {
+            "lines": 25,
+            "tokens": 211,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/raw-materials/route.ts": {
+            "lines": 93,
+            "tokens": 830,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 21,
+            "duplicatedTokens": 190,
+            "percentage": 22.58,
+            "percentageTokens": 22.89,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/products/route.ts": {
+            "lines": 56,
+            "tokens": 540,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 19,
+            "duplicatedTokens": 228,
+            "percentage": 33.93,
+            "percentageTokens": 42.22,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/product-variants/route.ts": {
+            "lines": 131,
+            "tokens": 1192,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 21,
+            "duplicatedTokens": 190,
+            "percentage": 16.03,
+            "percentageTokens": 15.94,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/product-categories/route.ts": {
+            "lines": 40,
+            "tokens": 395,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 12,
+            "duplicatedTokens": 133,
+            "percentage": 30,
+            "percentageTokens": 33.67,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-templates/route.ts": {
+            "lines": 73,
+            "tokens": 698,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 7,
+            "duplicatedTokens": 95,
+            "percentage": 9.59,
+            "percentageTokens": 13.61,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/process-runs/route.ts": {
+            "lines": 62,
+            "tokens": 637,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/orders/route.ts": {
+            "lines": 64,
+            "tokens": 566,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/health/route.ts": {
+            "lines": 20,
+            "tokens": 184,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/api/logbook.ts": {
+            "lines": 102,
+            "tokens": 1143,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/utils/responses.ts": {
+            "lines": 21,
+            "tokens": 288,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/utils/date.ts": {
+            "lines": 10,
+            "tokens": 184,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/RawMaterial.ts": {
+            "lines": 18,
+            "tokens": 94,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/ProductVariant.ts": {
+            "lines": 4,
+            "tokens": 30,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/Product.ts": {
+            "lines": 15,
+            "tokens": 96,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/ProcessStep.ts": {
+            "lines": 17,
+            "tokens": 120,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/PendingTask.ts": {
+            "lines": 11,
+            "tokens": 78,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/Order.ts": {
+            "lines": 11,
+            "tokens": 109,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/FilterOption.ts": {
+            "lines": 7,
+            "tokens": 53,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/types/Activities.ts": {
+            "lines": 18,
+            "tokens": 123,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/session.ts": {
+            "lines": 142,
+            "tokens": 1219,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/schemas.ts": {
+            "lines": 292,
+            "tokens": 4193,
+            "sources": 1,
+            "clones": 8,
+            "duplicatedLines": 54,
+            "duplicatedTokens": 950,
+            "percentage": 18.49,
+            "percentageTokens": 22.66,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/ordersClient.ts": {
+            "lines": 97,
+            "tokens": 1123,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/db.ts": {
+            "lines": 13,
+            "tokens": 92,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/cors.ts": {
+            "lines": 62,
+            "tokens": 507,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/consumption.ts": {
+            "lines": 170,
+            "tokens": 1600,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/code-sequences.ts": {
+            "lines": 26,
+            "tokens": 215,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/lib/availability.ts": {
+            "lines": 80,
+            "tokens": 704,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/constants/tableData.ts": {
+            "lines": 210,
+            "tokens": 1773,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/constants/navTabs.ts": {
+            "lines": 10,
+            "tokens": 119,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/constants/filterOptions.ts": {
+            "lines": 90,
+            "tokens": 1129,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/constants/deliveryConfig.ts": {
+            "lines": 26,
+            "tokens": 181,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/constants/api.ts": {
+            "lines": 82,
+            "tokens": 731,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/app/font.ts": {
+            "lines": 6,
+            "tokens": 65,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "../src/proxy.ts": {
+            "lines": 58,
+            "tokens": 544,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 4520,
+          "tokens": 44789,
+          "sources": 65,
+          "clones": 20,
+          "duplicatedLines": 192,
+          "duplicatedTokens": 2115,
+          "percentage": 4.25,
+          "percentageTokens": 4.72,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 20217,
+      "tokens": 188396,
+      "sources": 182,
+      "clones": 72,
+      "duplicatedLines": 1344,
+      "duplicatedTokens": 12948,
+      "percentage": 6.65,
+      "percentageTokens": 6.87,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "tsx",
+      "lines": 6,
+      "fragment": "const outputUnit = units.find((u) => u.id === selectedUnitId);\n      const wasteUnit = units.find((u) => u.id === wasteUnitId);\n      const outputFactor = Number(outputUnit?.factorToBase ?? 1);\n      const wasteFactor = Number(wasteUnit?.factorToBase ?? 1);\n\n      const parsedWasteQty",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-production/[productId]/[variantId]/results/page.tsx",
+        "start": 335,
+        "end": 340,
+        "startLoc": {
+          "line": 335,
+          "column": 7,
+          "position": 3313
+        },
+        "endLoc": {
+          "line": 340,
+          "column": 15,
+          "position": 3412
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/new-production/[productId]/[variantId]/results/page.tsx",
+        "start": 207,
+        "end": 212,
+        "startLoc": {
+          "line": 207,
+          "column": 7,
+          "position": 2353
+        },
+        "endLoc": {
+          "line": 212,
+          "column": 15,
+          "position": 2452
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 27,
+      "fragment": "</label>\n          <div className={styles.qtyRow}>\n            <input\n              type=\"number\"\n              min=\"0.001\"\n              step=\"0.001\"\n              className={styles.qtyInput}\n              value={wasteQty}\n              onChange={(e) => setWasteQty(e.target.value)}\n              placeholder=\"Cantidad\"\n            />\n            <select\n              className={styles.unitSelect}\n              value={wasteUnitId ?? \"\"}\n              onChange={(e) => setWasteUnitId(parseInt(e.target.value) || null)}\n            >\n              <option value=\"\">Unidad</option>\n              {units.map((u) => (\n                <option key={u.id} value={u.id}>\n                  {u.name}\n                </option>\n              ))}\n            </select>\n          </div>\n        </div>\n\n        {",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-production/[productId]/[variantId]/results/page.tsx",
+        "start": 514,
+        "end": 540,
+        "startLoc": {
+          "line": 514,
+          "column": 6,
+          "position": 4885
+        },
+        "endLoc": {
+          "line": 540,
+          "column": 2,
+          "position": 5098
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/new-production/[productId]/[variantId]/results/page.tsx",
+        "start": 386,
+        "end": 412,
+        "startLoc": {
+          "line": 386,
+          "column": 9,
+          "position": 3884
+        },
+        "endLoc": {
+          "line": 412,
+          "column": 2,
+          "position": 4097
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 12,
+      "fragment": "} from \"@/utils/responses\";\nimport {verifySession} from \"@/lib/session\";\n\nexport async function POST(\n  req: Request,\n  context: { params: Promise<{ id: string }> }\n) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n  const processTemplateId",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/templates/[id]/steps/route.ts",
+        "start": 4,
+        "end": 15,
+        "startLoc": {
+          "line": 4,
+          "column": 16,
+          "position": 45
+        },
+        "endLoc": {
+          "line": 15,
+          "column": 18,
+          "position": 161
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/inventory/items/[id]/restock/route.ts",
+        "start": 4,
+        "end": 16,
+        "startLoc": {
+          "line": 4,
+          "column": 2,
+          "position": 53
+        },
+        "endLoc": {
+          "line": 16,
+          "column": 7,
+          "position": 172
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 10,
+      "fragment": ": Request,\n  context: { params: Promise<{ id: string }> }\n) {\n  const runId = parseInt((await context.params).id);\n  if (isNaN(runId)) {\n    return idError(\"process run\");\n  }\n\n  try {\n    const run",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/process-runs/[id]/release/route.ts",
+        "start": 7,
+        "end": 16,
+        "startLoc": {
+          "line": 7,
+          "column": 5,
+          "position": 66
+        },
+        "endLoc": {
+          "line": 16,
+          "column": 4,
+          "position": 152
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/process-runs/[id]/reserve/route.ts",
+        "start": 9,
+        "end": 18,
+        "startLoc": {
+          "line": 9,
+          "column": 4,
+          "position": 101
+        },
+        "endLoc": {
+          "line": 18,
+          "column": 5,
+          "position": 187
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 12,
+      "fragment": ";\n\nexport async function POST(\n  req: Request,\n  context: { params: Promise<{ id: string }> }\n) {\n  const runId = parseInt((await context.params).id);\n  if (isNaN(runId)) {\n    return idError(\"process run\");\n  }\n\n  let",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/process-runs/[id]/finish/route.ts",
+        "start": 9,
+        "end": 20,
+        "startLoc": {
+          "line": 9,
+          "column": 20,
+          "position": 66
+        },
+        "endLoc": {
+          "line": 20,
+          "column": 4,
+          "position": 159
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/process-runs/[id]/reserve/route.ts",
+        "start": 6,
+        "end": 17,
+        "startLoc": {
+          "line": 6,
+          "column": 21,
+          "position": 87
+        },
+        "endLoc": {
+          "line": 17,
+          "column": 4,
+          "position": 180
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 11,
+      "fragment": ".safeParse(body);\n\n  if (!result.success) {\n    const formattedErr = z.flattenError(result.error);\n    return NextResponse.json(\n      { error: \"Invalid request body\", details: formattedErr },\n      { status: 400 }\n    );\n  }\n\n  const newStatus",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/orders/[id]/status/route.ts",
+        "start": 21,
+        "end": 31,
+        "startLoc": {
+          "line": 21,
+          "column": 16,
+          "position": 250
+        },
+        "endLoc": {
+          "line": 31,
+          "column": 10,
+          "position": 333
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/step-executions/[stepId]/[action]/route.ts",
+        "start": 179,
+        "end": 184,
+        "startLoc": {
+          "line": 179,
+          "column": 19,
+          "position": 1898
+        },
+        "endLoc": {
+          "line": 184,
+          "column": 10,
+          "position": 1974
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 78,
+      "fragment": "}>Nuevo pedido</h1>\n        </div>\n\n        {formError && (\n          <div className={styles.errorBanner} role=\"alert\">\n            <AlertCircle size={18} strokeWidth={2.2} />\n            <span>{formError}</span>\n          </div>\n        )}\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"cliente\">\n            Cliente\n          </label>\n          <input\n            id=\"cliente\"\n            type=\"text\"\n            className={styles.input}\n            placeholder=\"Nombre del cliente\"\n            value={clientName}\n            onChange={(e) => {\n              setClientName(e.target.value);\n              if (formError) setFormError(null);\n            }}\n          />\n        </div>\n\n        <div className={styles.field}>\n          <span className={styles.label}>Método de entrega</span>\n          <div className={styles.segment} role=\"radiogroup\" aria-label=\"Método de entrega\">\n            {availableVariants.map((variant) => (\n              <button\n                key={variant}\n                type=\"button\"\n                role=\"radio\"\n                aria-checked={deliveryVariant === variant}\n                className={`${styles.segmentOption} ${\n                  deliveryVariant === variant ? styles.segmentActive : \"\"\n                }`}\n                onClick={() => setDeliveryVariant(variant)}\n              >\n                {shortDeliveryLabels[variant]}\n              </button>\n            ))}\n          </div>\n        </div>\n\n        <div className={styles.field}>\n          <span className={styles.label}>Fecha de entrega</span>\n          <DatePicker\n            value={deliveryDate}\n            onChange={(date) => {\n              setDeliveryDate(date);\n              if (formError) setFormError(null);\n            }}\n          />\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"direccion\">\n            Dirección de entrega\n          </label>\n          <TextField\n            id=\"direccion\"\n            block\n            placeholder=\"Calle, número, colonia, ciudad\"\n            value={address}\n            onChange={(e) => {\n              setAddress(e.target.value);\n              if (formError) setFormError(null);\n            }}\n          />\n        </div>\n\n        <div className={styles.field}>\n          <span className={styles.label}>Productos</span>\n          {products.length > 0 ? (\n            <OrderedProducts products={products} onChange={setOrderItems",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 213,
+        "end": 290,
+        "startLoc": {
+          "line": 213,
+          "column": 6,
+          "position": 2082
+        },
+        "endLoc": {
+          "line": 290,
+          "column": 14,
+          "position": 2711
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 335,
+        "end": 416,
+        "startLoc": {
+          "line": 335,
+          "column": 4,
+          "position": 3302
+        },
+        "endLoc": {
+          "line": 416,
+          "column": 18,
+          "position": 3940
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 25,
+      "fragment": "} onChange={setOrderItems} />\n          ) : (\n            <p className={styles.loadingText}>Cargando productos...</p>\n          )}\n\n          {lowStockItems.length > 0 && (\n            <div className={styles.warningBanner} role=\"status\">\n              <AlertTriangle size={18} strokeWidth={2.2} className={styles.warningIcon} />\n              <div className={styles.warningContent}>\n                <strong>Stock actual insuficiente (se guardará como pre-pedido):</strong>\n                <ul className={styles.warningList}>\n                  {lowStockItems.map((item) => (\n                    <li key={item.label}>\n                      {item.label}: solicitas <strong>{item.requested}</strong> y hay{\" \"}\n                      <strong>{item.available}</strong> disponibles.\n                    </li>\n                  ))}\n                </ul>\n              </div>\n            </div>\n          )}\n        </div>\n\n        <div className={styles.submit}>\n          <Button onClick={handleSubmit",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 290,
+        "end": 314,
+        "startLoc": {
+          "line": 290,
+          "column": 9,
+          "position": 2706
+        },
+        "endLoc": {
+          "line": 314,
+          "column": 13,
+          "position": 2986
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 416,
+        "end": 442,
+        "startLoc": {
+          "line": 416,
+          "column": 18,
+          "position": 3941
+        },
+        "endLoc": {
+          "line": 442,
+          "column": 11,
+          "position": 4221
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 36,
+      "fragment": ";\n\ninterface ApiProductVariant {\n  id: number | string;\n  name?: string | null;\n  presentation?: string | null;\n  imageUrl?: string | null;\n  availableStock?: number | string | null;\n  product?: { name?: string | null; categoryId?: number | string | null } | null;\n  inventory?: Array<{ onHand?: number | string | null }>;\n  defaultUnit?: { name?: string | null } | null;\n}\n\ntype OrderItemDraft = {\n  productId: string;\n  quantity: number;\n};\n\nfunction mapDeliveryVariantToApi(variant: keyof typeof deliveryVariants) {\n  switch (variant) {\n    case \"personal\":\n      return \"PERSONAL\" as const;\n    case \"consignment\":\n      return \"CONSIGNMENT\" as const;\n    default:\n      return \"MAIL\" as const;\n  }\n}\n\nconst shortDeliveryLabels: Record<keyof typeof deliveryVariants, string> = {\n  mail: \"Correo\",\n  personal: \"Personal\",\n  consignment: \"Consignación\",\n};\n\nconst",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 13,
+        "end": 48,
+        "startLoc": {
+          "line": 13,
+          "column": 24,
+          "position": 136
+        },
+        "endLoc": {
+          "line": 48,
+          "column": 6,
+          "position": 450
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 19,
+        "end": 54,
+        "startLoc": {
+          "line": 19,
+          "column": 2,
+          "position": 184
+        },
+        "endLoc": {
+          "line": 54,
+          "column": 9,
+          "position": 498
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 34,
+      "fragment": ");\n\n  useEffect(() => {\n    let mounted = true;\n\n    async function loadProducts() {\n      const response = await fetch(\"/api/product-variants\", { credentials: \"include\" });\n      if (!response.ok) return;\n      const data: ApiProductVariant[] = await response.json();\n      if (!mounted) return;\n\n      setProducts(\n        data.map((variant) => ({\n          id: String(variant.id),\n          name: variant.product?.name ?? \"Producto\",\n          presentation: variant.name ?? variant.presentation ?? \"\",\n          image: variant.imageUrl || \"/globe.svg\",\n          quantity: Number(variant.availableStock ?? variant.inventory?.[0]?.onHand ?? 0),\n          units: variant.defaultUnit?.name ?? \"\",\n          categoryId: String(variant.product?.categoryId ?? \"\"),\n          variantId: String(variant.id),\n        }))\n      );\n    }\n\n    loadProducts();\n\n    return () => {\n      mounted = false;\n    };\n  }, []);\n\n  const lowStockItems = useMemo(() => {\n    if (products.length === 0 || orderItems.length === 0)",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 61,
+        "end": 94,
+        "startLoc": {
+          "line": 61,
+          "column": 2,
+          "position": 679
+        },
+        "endLoc": {
+          "line": 94,
+          "column": 2,
+          "position": 1037
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 113,
+        "end": 146,
+        "startLoc": {
+          "line": 113,
+          "column": 2,
+          "position": 1296
+        },
+        "endLoc": {
+          "line": 146,
+          "column": 3,
+          "position": 1655
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 27,
+      "fragment": ") return [];\n    const requestedByProduct = new Map<string, number>();\n    for (const item of orderItems) {\n      if (!item.productId || item.quantity <= 0) continue;\n      requestedByProduct.set(\n        item.productId,\n        (requestedByProduct.get(item.productId) ?? 0) + item.quantity\n      );\n    }\n\n    const warnings: { label: string; requested: number; available: number }[] = [];\n    for (const [productId, requested] of requestedByProduct.entries()) {\n      const product = products.find((p) => p.id === productId);\n      if (!product) continue;\n      if (requested > product.quantity) {\n        const label = product.presentation\n          ? `${product.name} (${product.presentation})`\n          : product.name;\n        warnings.push({\n          label,\n          requested,\n          available: product.quantity,\n        });\n      }\n    }\n    return warnings;\n  }, [products, orderItems]",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 94,
+        "end": 120,
+        "startLoc": {
+          "line": 94,
+          "column": 2,
+          "position": 1037
+        },
+        "endLoc": {
+          "line": 120,
+          "column": 2,
+          "position": 1344
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 146,
+        "end": 172,
+        "startLoc": {
+          "line": 146,
+          "column": 10,
+          "position": 1661
+        },
+        "endLoc": {
+          "line": 172,
+          "column": 2,
+          "position": 1968
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 40,
+      "fragment": "setFormError(null);\n\n    if (!clientName.trim()) {\n      setFormError(\"El nombre del cliente es obligatorio.\");\n      return;\n    }\n\n    if (!deliveryDate) {\n      setFormError(\"Selecciona una fecha de entrega.\");\n      return;\n    }\n\n    if (!address.trim()) {\n      setFormError(\"La dirección de entrega es obligatoria.\");\n      return;\n    }\n\n    const validItems = orderItems\n      .map((item) => ({\n        productVariantId: parseInt(item.productId, 10),\n        quantity: item.quantity,\n      }))\n      .filter((item) => !Number.isNaN(item.productVariantId) && item.quantity > 0);\n    if (validItems.length === 0) {\n      setFormError(\"Agrega al menos un producto con cantidad mayor a cero.\");\n      return;\n    }\n\n    const payload = {\n      clientName: clientName.trim(),\n      addressText: address.trim(),\n      deliveryDate: deliveryDate.toISOString(),\n      deliveryVariant: mapDeliveryVariantToApi(deliveryVariant),\n      orderItems: validItems.map((item) => ({\n        productVariantId: item.productVariantId,\n        quantity: item.quantity,\n        unitId: null,\n        notes: null,\n      })),\n      status: \"SCHEDULED\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 123,
+        "end": 162,
+        "startLoc": {
+          "line": 123,
+          "column": 5,
+          "position": 1366
+        },
+        "endLoc": {
+          "line": 162,
+          "column": 12,
+          "position": 1680
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 178,
+        "end": 217,
+        "startLoc": {
+          "line": 178,
+          "column": 5,
+          "position": 2030
+        },
+        "endLoc": {
+          "line": 217,
+          "column": 2,
+          "position": 2344
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 9,
+      "fragment": ",\n        credentials: \"include\",\n        headers: { \"Content-Type\": \"application/json\" },\n        body: JSON.stringify(payload),\n      });\n\n      if (!response.ok) {\n        const err = await response.json().catch(() => ({}));\n        throw new Error(err.error || \"No se pudo crear el pedido.\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 171,
+        "end": 179,
+        "startLoc": {
+          "line": 171,
+          "column": 7,
+          "position": 1746
+        },
+        "endLoc": {
+          "line": 179,
+          "column": 30,
+          "position": 1841
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 226,
+        "end": 234,
+        "startLoc": {
+          "line": 226,
+          "column": 6,
+          "position": 2466
+        },
+        "endLoc": {
+          "line": 234,
+          "column": 35,
+          "position": 2561
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 66,
+      "fragment": ">\n        </div>\n\n        {formError && (\n          <div className={styles.errorBanner} role=\"alert\">\n            <AlertCircle size={18} strokeWidth={2.2} />\n            <span>{formError}</span>\n          </div>\n        )}\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"cliente\">\n            Cliente\n          </label>\n          <input\n            id=\"cliente\"\n            type=\"text\"\n            className={styles.input}\n            placeholder=\"Nombre del cliente\"\n            value={clientName}\n            onChange={(e) => {\n              setClientName(e.target.value);\n              if (formError) setFormError(null);\n            }}\n          />\n        </div>\n\n        <div className={styles.field}>\n          <span className={styles.label}>Método de entrega</span>\n          <div className={styles.segment} role=\"radiogroup\" aria-label=\"Método de entrega\">\n            {availableVariants.map((variant) => (\n              <button\n                key={variant}\n                type=\"button\"\n                role=\"radio\"\n                aria-checked={deliveryVariant === variant}\n                className={`${styles.segmentOption} ${\n                  deliveryVariant === variant ? styles.segmentActive : \"\"\n                }`}\n                onClick={() => setDeliveryVariant(variant)}\n              >\n                {shortDeliveryLabels[variant]}\n              </button>\n            ))}\n          </div>\n        </div>\n\n        <div className={styles.field}>\n          <span className={styles.label}>Fecha de entrega</span>\n          <DatePicker\n            value={deliveryDate}\n            onChange={(date) => {\n              setDeliveryDate(date);\n              if (formError) setFormError(null);\n            }}\n          />\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"direccion\">\n            Dirección de entrega\n          </label>\n          <TextField\n            id=\"direccion\"\n            block\n            placeholder=\"Calle, número, colonia, ciudad",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 213,
+        "end": 278,
+        "startLoc": {
+          "line": 213,
+          "column": 3,
+          "position": 2089
+        },
+        "endLoc": {
+          "line": 278,
+          "column": 31,
+          "position": 2601
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 337,
+        "end": 402,
+        "startLoc": {
+          "line": 337,
+          "column": 7,
+          "position": 3318
+        },
+        "endLoc": {
+          "line": 402,
+          "column": 19,
+          "position": 3830
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 10,
+      "fragment": "/>\n          ) : (\n            <p className={styles.loadingText}>Cargando productos...</p>\n          )}\n\n          {lowStockItems.length > 0 && (\n            <div className={styles.warningBanner} role=\"status\">\n              <AlertTriangle size={18} strokeWidth={2.2} className={styles.warningIcon} />\n              <div className={styles.warningContent}>\n                <strong>Stock actual insuficiente (se guardará",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 290,
+        "end": 299,
+        "startLoc": {
+          "line": 290,
+          "column": 2,
+          "position": 2714
+        },
+        "endLoc": {
+          "line": 299,
+          "column": 9,
+          "position": 2833
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 418,
+        "end": 427,
+        "startLoc": {
+          "line": 418,
+          "column": 13,
+          "position": 3949
+        },
+        "endLoc": {
+          "line": 427,
+          "column": 12,
+          "position": 4068
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 17,
+      "fragment": "como pre-pedido):</strong>\n                <ul className={styles.warningList}>\n                  {lowStockItems.map((item) => (\n                    <li key={item.label}>\n                      {item.label}: solicitas <strong>{item.requested}</strong> y hay{\" \"}\n                      <strong>{item.available}</strong> disponibles.\n                    </li>\n                  ))}\n                </ul>\n              </div>\n            </div>\n          )}\n        </div>\n\n        <div className={styles.submit}>\n          <Button onClick={handleSubmit} disabled={submitting}>\n            {submitting",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 299,
+        "end": 315,
+        "startLoc": {
+          "line": 299,
+          "column": 2,
+          "position": 2835
+        },
+        "endLoc": {
+          "line": 315,
+          "column": 11,
+          "position": 2998
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 427,
+        "end": 443,
+        "startLoc": {
+          "line": 427,
+          "column": 2,
+          "position": 4070
+        },
+        "endLoc": {
+          "line": 443,
+          "column": 7,
+          "position": 4233
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 17,
+      "fragment": "}>{clientName}</strong>\n          </div>\n\n          <div className={styles.infoItem}>\n            <span className={styles.infoLabel}>\n              <CalendarIcon size={16} strokeWidth={2.2} />\n              <span>Fecha de entrega</span>\n            </span>\n            <strong className={styles.infoValue}>{formatMXDateLong(deliveryDate)}</strong>\n          </div>\n\n          <div className={styles.infoItem}>\n            <span className={styles.infoLabel}>\n              <MapPin size={16} strokeWidth={2.2} />\n              <span>Dirección de entrega</span>\n            </span>\n            <p className={styles.addressText",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/page.tsx",
+        "start": 196,
+        "end": 212,
+        "startLoc": {
+          "line": 196,
+          "column": 10,
+          "position": 1880
+        },
+        "endLoc": {
+          "line": 212,
+          "column": 12,
+          "position": 2056
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/page.tsx",
+        "start": 190,
+        "end": 204,
+        "startLoc": {
+          "line": 190,
+          "column": 9,
+          "position": 1809
+        },
+        "endLoc": {
+          "line": 204,
+          "column": 10,
+          "position": 1966
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 7,
+      "fragment": "= () => {\n  const { orderId } = useParams<{ orderId: string }>();\n  const router = useRouter();\n\n  const [order, setOrder] = useState<OrderDetails | null>(null);\n  const [loading, setLoading] = useState(true);\n  const [statusError",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/page.tsx",
+        "start": 37,
+        "end": 43,
+        "startLoc": {
+          "line": 37,
+          "column": 2,
+          "position": 331
+        },
+        "endLoc": {
+          "line": 43,
+          "column": 12,
+          "position": 426
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 60,
+        "end": 66,
+        "startLoc": {
+          "line": 60,
+          "column": 2,
+          "position": 596
+        },
+        "endLoc": {
+          "line": 66,
+          "column": 9,
+          "position": 691
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 24,
+      "fragment": "] = useState(false);\n\n  useEffect(() => {\n    let mounted = true;\n    const idNum = Number(orderId);\n    if (Number.isNaN(idNum)) {\n      // eslint-disable-next-line react-hooks/set-state-in-effect\n      setOrder(null);\n      setLoading(false);\n      return;\n    }\n    fetchOrderByIdClient(idNum)\n      .then((o) => mounted && setOrder(o))\n      .catch((err) => {\n        console.error(\"Failed to fetch order\", err);\n        if (mounted) setOrder(null);\n      })\n      .finally(() => mounted && setLoading(false));\n    return () => {\n      mounted = false;\n    };\n  }, [orderId]);\n\n  if",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/page.tsx",
+        "start": 45,
+        "end": 68,
+        "startLoc": {
+          "line": 45,
+          "column": 18,
+          "position": 479
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 3,
+          "position": 682
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/edit/page.tsx",
+        "start": 76,
+        "end": 99,
+        "startLoc": {
+          "line": 76,
+          "column": 10,
+          "position": 921
+        },
+        "endLoc": {
+          "line": 99,
+          "column": 10,
+          "position": 1124
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 18,
+      "fragment": ": NextRequest,\n  context: RouteContext\n) {\n  const payload = await verifySession();\n\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n\n  const { id } = await context.params;\n  const userId = parseInt(id);\n\n  if (isNaN(userId)) {\n    return idError(\"user\");\n  }\n\n  try {\n    const body",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/users/[id]/route.ts",
+        "start": 45,
+        "end": 62,
+        "startLoc": {
+          "line": 45,
+          "column": 4,
+          "position": 366
+        },
+        "endLoc": {
+          "line": 62,
+          "column": 5,
+          "position": 499
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/users/[id]/route.ts",
+        "start": 11,
+        "end": 28,
+        "startLoc": {
+          "line": 11,
+          "column": 5,
+          "position": 98
+        },
+        "endLoc": {
+          "line": 28,
+          "column": 5,
+          "position": 231
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 19,
+      "fragment": "(\n  _req: NextRequest,\n  context: RouteContext\n) {\n  const payload = await verifySession();\n\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n\n  const { id } = await context.params;\n  const userId = parseInt(id);\n\n  if (isNaN(userId)) {\n    return idError(\"user\");\n  }\n\n  try {\n    await",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/users/[id]/route.ts",
+        "start": 95,
+        "end": 113,
+        "startLoc": {
+          "line": 95,
+          "column": 7,
+          "position": 800
+        },
+        "endLoc": {
+          "line": 113,
+          "column": 6,
+          "position": 935
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/users/[id]/route.ts",
+        "start": 10,
+        "end": 28,
+        "startLoc": {
+          "line": 10,
+          "column": 4,
+          "position": 94
+        },
+        "endLoc": {
+          "line": 28,
+          "column": 6,
+          "position": 229
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 9,
+      "fragment": "(\n  req: Request,\n  context: { params: Promise<{ id: string }> }\n) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n  const stepId",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/template-steps/[id]/route.ts",
+        "start": 7,
+        "end": 15,
+        "startLoc": {
+          "line": 7,
+          "column": 4,
+          "position": 67
+        },
+        "endLoc": {
+          "line": 15,
+          "column": 7,
+          "position": 157
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/inventory/items/[id]/restock/route.ts",
+        "start": 7,
+        "end": 16,
+        "startLoc": {
+          "line": 7,
+          "column": 5,
+          "position": 81
+        },
+        "endLoc": {
+          "line": 16,
+          "column": 7,
+          "position": 172
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 12,
+      "fragment": ": Request,\n  context: { params: Promise<{ id: string }> }\n) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n  const stepId = parseInt((await context.params).id);\n  if (isNaN(stepId)) {\n    return idError('template step')\n  }\n  await",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/template-steps/[id]/route.ts",
+        "start": 85,
+        "end": 96,
+        "startLoc": {
+          "line": 85,
+          "column": 5,
+          "position": 839
+        },
+        "endLoc": {
+          "line": 96,
+          "column": 6,
+          "position": 967
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/inventory/items/[id]/restock/route.ts",
+        "start": 8,
+        "end": 19,
+        "startLoc": {
+          "line": 8,
+          "column": 4,
+          "position": 85
+        },
+        "endLoc": {
+          "line": 19,
+          "column": 6,
+          "position": 199
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 10,
+      "fragment": "export async function PUT(\n  req: Request,\n  context: { params: Promise<{ id: string }> }\n) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n\n  try",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/process-templates/[id]/route.ts",
+        "start": 43,
+        "end": 52,
+        "startLoc": {
+          "line": 43,
+          "column": 1,
+          "position": 375
+        },
+        "endLoc": {
+          "line": 52,
+          "column": 4,
+          "position": 471
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/template-steps/[id]/route.ts",
+        "start": 7,
+        "end": 16,
+        "startLoc": {
+          "line": 7,
+          "column": 1,
+          "position": 60
+        },
+        "endLoc": {
+          "line": 16,
+          "column": 6,
+          "position": 170
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 6,
+      "fragment": ": NextRequest, context: { params: Promise<{ id: string }> }) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n  const orderId",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/orders/[id]/route.ts",
+        "start": 87,
+        "end": 92,
+        "startLoc": {
+          "line": 87,
+          "column": 4,
+          "position": 854
+        },
+        "endLoc": {
+          "line": 92,
+          "column": 8,
+          "position": 938
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/logbook/process-runs/[id]/route.ts",
+        "start": 6,
+        "end": 11,
+        "startLoc": {
+          "line": 6,
+          "column": 8,
+          "position": 61
+        },
+        "endLoc": {
+          "line": 11,
+          "column": 13,
+          "position": 145
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 10,
+      "fragment": "const endDate = new Date(dateTo as string);\n      endDate.setDate(endDate.getDate() + 1);\n      where.startedAt.lt = endDate;\n    }\n  }\n\n  if (productVariantId) {\n    const productId = parseInt(productVariantId);\n    if (!isNaN(productId)) {\n      where.processRun",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/logbook/my-tasks/route.ts",
+        "start": 31,
+        "end": 40,
+        "startLoc": {
+          "line": 31,
+          "column": 7,
+          "position": 290
+        },
+        "endLoc": {
+          "line": 40,
+          "column": 11,
+          "position": 382
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/logbook/process-runs/route.ts",
+        "start": 46,
+        "end": 55,
+        "startLoc": {
+          "line": 46,
+          "column": 7,
+          "position": 475
+        },
+        "endLoc": {
+          "line": 55,
+          "column": 17,
+          "position": 567
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 24,
+      "fragment": ".id}>\n                  {variant.product?.name ? `${variant.product.name} — ${variant.name}` : variant.name}\n                </option>\n              ))}\n            </select>\n            <button\n              type=\"button\"\n              className={styles.linkButton}\n              onClick={() => setShowCreateProduct((prev) => !prev)}\n            >\n              {showCreateProduct ? \"Cancelar producto nuevo\" : \"+ Crear producto nuevo\"}\n            </button>\n\n            {showCreateProduct && (\n              <div className={styles.subPanel}>\n                <p className={styles.subTitle}>Producto nuevo</p>\n\n                <div className={styles.subField}>\n                  <label className={styles.label} htmlFor=\"nueva-categoria\">\n                    Categoría\n                  </label>\n                  <select\n                    id=\"nueva-categoria\"\n                    className={styles",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 471,
+        "end": 494,
+        "startLoc": {
+          "line": 471,
+          "column": 8,
+          "position": 4336
+        },
+        "endLoc": {
+          "line": 494,
+          "column": 7,
+          "position": 4544
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 513,
+        "end": 536,
+        "startLoc": {
+          "line": 513,
+          "column": 2,
+          "position": 5482
+        },
+        "endLoc": {
+          "line": 536,
+          "column": 14,
+          "position": 5674
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 13,
+      "fragment": "const [showCreateProduct, setShowCreateProduct] = useState(false);\n  const [newCategoryId, setNewCategoryId] = useState(\"\");\n  const [newProductName, setNewProductName] = useState(\"\");\n  const [newProductSku, setNewProductSku] = useState(\"\");\n  const [newVariantName, setNewVariantName] = useState(\"\");\n  const [skuHint, setSkuHint] = useState<string | null>(null);\n  const [creatingProduct, setCreatingProduct] = useState(false);\n  const [createProductError, setCreateProductError] = useState<string | null>(null);\n  const [showCreateCategory, setShowCreateCategory] = useState(false);\n  const [newCategoryName, setNewCategoryName] = useState(\"\");\n  const [creatingCategory, setCreatingCategory] = useState(false);\n\n  const",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 59,
+        "end": 71,
+        "startLoc": {
+          "line": 59,
+          "column": 3,
+          "position": 435
+        },
+        "endLoc": {
+          "line": 71,
+          "column": 6,
+          "position": 648
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 64,
+        "end": 76,
+        "startLoc": {
+          "line": 64,
+          "column": 5,
+          "position": 615
+        },
+        "endLoc": {
+          "line": 76,
+          "column": 54,
+          "position": 828
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 32,
+      "fragment": ");\n\n  const handleCreateCategory = async () => {\n    setCreateProductError(null);\n    if (!newCategoryName.trim()) {\n      setCreateProductError(\"El nombre de la categoría es obligatorio.\");\n      return;\n    }\n    try {\n      setCreatingCategory(true);\n      const res = await fetch(\"/api/product-categories\", {\n        method: \"POST\",\n        credentials: \"include\",\n        headers: { \"Content-Type\": \"application/json\" },\n        body: JSON.stringify({ name: newCategoryName.trim(), isActive: true }),\n      });\n      if (!res.ok) {\n        const err = await res.json().catch(() => ({}));\n        throw new Error(err.error || \"No se pudo crear la categoría.\");\n      }\n      const category = await res.json();\n      setCategories((prev) => [...prev, category]);\n      setNewCategoryId(String(category.id));\n      setShowCreateCategory(false);\n      setNewCategoryName(\"\");\n    } catch (err) {\n      setCreateProductError(err instanceof Error ? err.message : \"No se pudo crear la categoría.\");\n    } finally {\n      setCreatingCategory(false);\n    }\n  };\n  const [",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 69,
+        "end": 100,
+        "startLoc": {
+          "line": 69,
+          "column": 6,
+          "position": 643
+        },
+        "endLoc": {
+          "line": 100,
+          "column": 2,
+          "position": 966
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 178,
+        "end": 210,
+        "startLoc": {
+          "line": 178,
+          "column": 2,
+          "position": 2157
+        },
+        "endLoc": {
+          "line": 210,
+          "column": 18,
+          "position": 2481
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 26,
+      "fragment": "};\n\n  const handleGenerateSku = async () => {\n    setCreateProductError(null);\n    if (!newCategoryId) {\n      setCreateProductError(\"Selecciona primero una categoría para generar el SKU.\");\n      return;\n    }\n    try {\n      const res = await fetch(`/api/products/next-sku?category_id=${newCategoryId}`, {\n        credentials: \"include\",\n        cache: \"no-store\",\n      });\n      if (!res.ok) throw new Error(\"No se pudo generar el SKU.\");\n      const data = await res.json();\n      setNewProductSku(data.sku);\n      setSkuHint(data.convention);\n    } catch (err) {\n      setCreateProductError(err instanceof Error ? err.message : \"No se pudo generar el SKU.\");\n    }\n  };\n\n  const handleCreateProductAndVariant = async () => {\n    setCreateProductError(null);\n\n    if (!newCategoryId) {",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 217,
+        "end": 242,
+        "startLoc": {
+          "line": 217,
+          "column": 3,
+          "position": 2196
+        },
+        "endLoc": {
+          "line": 242,
+          "column": 2,
+          "position": 2417
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 208,
+        "end": 232,
+        "startLoc": {
+          "line": 208,
+          "column": 5,
+          "position": 2474
+        },
+        "endLoc": {
+          "line": 232,
+          "column": 7,
+          "position": 2694
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 28,
+      "fragment": "try {\n      setCreatingProduct(true);\n\n      const productRes = await fetch(\"/api/products\", {\n        method: \"POST\",\n        credentials: \"include\",\n        headers: { \"Content-Type\": \"application/json\" },\n        body: JSON.stringify({\n          categoryId: parseInt(newCategoryId, 10),\n          sku: newProductSku.trim(),\n          name: newProductName.trim(),\n          isActive: true,\n        }),\n      });\n      if (!productRes.ok) {\n        const err = await productRes.json().catch(() => ({}));\n        throw new Error(err.error || \"No se pudo crear el producto.\");\n      }\n      const product = await productRes.json();\n\n      const variantRes = await fetch(\"/api/product-variants\", {\n        method: \"POST\",\n        credentials: \"include\",\n        headers: { \"Content-Type\": \"application/json\" },\n        body: JSON.stringify({\n          productId: product.id,\n          name: newVariantName.trim(),\n          isActive: true,",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 259,
+        "end": 286,
+        "startLoc": {
+          "line": 259,
+          "column": 5,
+          "position": 2519
+        },
+        "endLoc": {
+          "line": 286,
+          "column": 2,
+          "position": 2794
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 237,
+        "end": 260,
+        "startLoc": {
+          "line": 237,
+          "column": 9,
+          "position": 2764
+        },
+        "endLoc": {
+          "line": 260,
+          "column": 2,
+          "position": 3036
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 9,
+      "fragment": "}),\n      });\n      if (!variantRes.ok) {\n        const err = await variantRes.json().catch(() => ({}));\n        throw new Error(err.error || \"No se pudo crear la variante.\");\n      }\n      const variant = await variantRes.json();\n\n      // Add to the list and select it.",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 287,
+        "end": 295,
+        "startLoc": {
+          "line": 287,
+          "column": 9,
+          "position": 2797
+        },
+        "endLoc": {
+          "line": 295,
+          "column": 34,
+          "position": 2885
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 260,
+        "end": 268,
+        "startLoc": {
+          "line": 260,
+          "column": 2,
+          "position": 3036
+        },
+        "endLoc": {
+          "line": 268,
+          "column": 6,
+          "position": 3124
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 14,
+      "fragment": "setShowCreateProduct(false);\n      setNewCategoryId(\"\");\n      setNewProductName(\"\");\n      setNewProductSku(\"\");\n      setNewVariantName(\"\");\n      setSkuHint(null);\n    } catch (err) {\n      setCreateProductError(err instanceof Error ? err.message : \"No se pudo crear el producto.\");\n    } finally {\n      setCreatingProduct(false);\n    }\n  };\n\n  const handleSubmit",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 305,
+        "end": 318,
+        "startLoc": {
+          "line": 305,
+          "column": 7,
+          "position": 2973
+        },
+        "endLoc": {
+          "line": 318,
+          "column": 13,
+          "position": 3071
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 271,
+        "end": 284,
+        "startLoc": {
+          "line": 271,
+          "column": 13,
+          "position": 3145
+        },
+        "endLoc": {
+          "line": 284,
+          "column": 21,
+          "position": 3243
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 10,
+      "fragment": ", {\n        method: \"POST\",\n        credentials: \"include\",\n        headers: { \"Content-Type\": \"application/json\" },\n        body: JSON.stringify(payload),\n      });\n\n      if (!response.ok) {\n        const err = await response.json().catch(() => ({}));\n        throw new Error(err.error || \"No se pudo crear el proceso.\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 402,
+        "end": 411,
+        "startLoc": {
+          "line": 402,
+          "column": 43,
+          "position": 3708
+        },
+        "endLoc": {
+          "line": 411,
+          "column": 31,
+          "position": 3812
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/new-order/page.tsx",
+        "start": 170,
+        "end": 234,
+        "startLoc": {
+          "line": 170,
+          "column": 14,
+          "position": 1737
+        },
+        "endLoc": {
+          "line": 234,
+          "column": 35,
+          "position": 2561
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 14,
+      "fragment": ">\n              {showCreateProduct ? \"Cancelar producto nuevo\" : \"+ Crear producto nuevo\"}\n            </button>\n\n            {showCreateProduct && (\n              <div className={styles.subPanel}>\n                <p className={styles.subTitle}>Producto nuevo</p>\n\n                <div className={styles.subField}>\n                  <label className={styles.label} htmlFor=\"nueva-categoria\">\n                    Categoría\n                  </label>\n                  <select\n                    ",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 480,
+        "end": 493,
+        "startLoc": {
+          "line": 480,
+          "column": 13,
+          "position": 4429
+        },
+        "endLoc": {
+          "line": 493,
+          "column": 21,
+          "position": 4534
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 522,
+        "end": 535,
+        "startLoc": {
+          "line": 522,
+          "column": 33,
+          "position": 5559
+        },
+        "endLoc": {
+          "line": 535,
+          "column": 49,
+          "position": 5664
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 11,
+      "fragment": "</button>\n                  </div>\n                  {skuHint ? <p className={styles.hint}>{skuHint}</p> : null}\n                </div>\n\n                <div className={styles.subField}>\n                  <label className={styles.label} htmlFor=\"nueva-variante\">\n                    Nombre de la variante\n                  </label>\n                  <input\n                    ",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 573,
+        "end": 583,
+        "startLoc": {
+          "line": 573,
+          "column": 21,
+          "position": 5110
+        },
+        "endLoc": {
+          "line": 583,
+          "column": 21,
+          "position": 5203
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/templates/page.tsx",
+        "start": 610,
+        "end": 620,
+        "startLoc": {
+          "line": 610,
+          "column": 49,
+          "position": 6208
+        },
+        "endLoc": {
+          "line": 620,
+          "column": 49,
+          "position": 6301
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 8,
+      "fragment": ") {\n    const week: DayCell[] = [];\n    for (let i = 0; i < 7; i++) {\n      const cellDate = new Date(cursor);\n      const k = keyFromLocalDate(cellDate);\n      const orders = ordersByDate.get(k) ?? [];\n\n      week.push({ date: cellDate, isCurrentMonth: false",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/orders/calendar/page.tsx",
+        "start": 55,
+        "end": 62,
+        "startLoc": {
+          "line": 55,
+          "column": 2,
+          "position": 596
+        },
+        "endLoc": {
+          "line": 62,
+          "column": 6,
+          "position": 708
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/calendar/page.tsx",
+        "start": 37,
+        "end": 46,
+        "startLoc": {
+          "line": 37,
+          "column": 4,
+          "position": 413
+        },
+        "endLoc": {
+          "line": 46,
+          "column": 9,
+          "position": 527
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 44,
+      "fragment": "={styles.wrapper}>\n            <h1 className={styles.title}>Inventario</h1>\n\n            <HeaderNavigator tabs={inventoryTabs} variant=\"full\" />\n\n            <div className={styles.toolbar}>\n                <div className={styles.search}>\n                    <Search size={20} className={styles.searchIcon} />\n                    <input\n                        type=\"text\"\n                        placeholder=\"Buscar elementos\"\n                        value={search}\n                        onChange={(e) => setSearch(e.target.value)}\n                    />\n                </div>\n\n                <FilterButton\n                    title=\"Ordenar\"\n                    options={inventorySortOptions}\n                    onChange={setSort}\n                    variant=\"outline\"\n                />\n            </div>\n\n            <div className={styles.cardList}>\n                {visible.map((item) => (\n                    <ProductCard\n                        photo={item.image}\n                        key={item.id}\n                        {...item}\n                        onClick={() => router.push(`/inventory/details/${item.id}`)}\n                    />\n                ))}\n\n                {visible.length === 0 && (\n                    <p className={styles.noResults}>\n                        Ningún producto coincide con la búsqueda.\n                    </p>\n                )}\n\n                <button\n                    type=\"button\"\n                    className={styles.addBtn}\n                    onClick={() => router.push(\"/inventory/new-product\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/products/page.tsx",
+        "start": 99,
+        "end": 142,
+        "startLoc": {
+          "line": 99,
+          "column": 10,
+          "position": 1020
+        },
+        "endLoc": {
+          "line": 142,
+          "column": 25,
+          "position": 1357
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/raw/page.tsx",
+        "start": 133,
+        "end": 176,
+        "startLoc": {
+          "line": 133,
+          "column": 10,
+          "position": 1365
+        },
+        "endLoc": {
+          "line": 176,
+          "column": 30,
+          "position": 1704
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 14,
+      "fragment": "\"use client\";\n\nimport { useEffect, useMemo, useState } from \"react\";\nimport ProductCard from \"@/components/ProductCard\";\nimport HeaderNavigator from \"@/components/HeaderNavigator\";\nimport FilterButton from \"@/components/FilterButton\";\nimport { inventoryTabs } from \"@/constants/navTabs\";\nimport { inventorySortOptions } from \"@/constants/filterOptions\";\nimport { FilterOption } from \"@/types/FilterOption\";\nimport styles from \"../InventoryPage.module.css\";\nimport { Search, Plus } from \"lucide-react\";\nimport { useRouter } from \"next/navigation\";\n\ntype InventoryProductRow",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/products/page.tsx",
+        "start": 1,
+        "end": 14,
+        "startLoc": {
+          "line": 1,
+          "column": 1,
+          "position": 0
+        },
+        "endLoc": {
+          "line": 14,
+          "column": 20,
+          "position": 130
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/raw/page.tsx",
+        "start": 1,
+        "end": 14,
+        "startLoc": {
+          "line": 1,
+          "column": 1,
+          "position": 0
+        },
+        "endLoc": {
+          "line": 14,
+          "column": 16,
+          "position": 130
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 9,
+      "fragment": "[]>([]);\n    const [sort, setSort] = useState<FilterOption>(inventorySortOptions[0]);\n    const router = useRouter();\n\n    useEffect(() => {\n        let mounted = true;\n\n        async function load() {\n            const response",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/products/page.tsx",
+        "start": 42,
+        "end": 50,
+        "startLoc": {
+          "line": 42,
+          "column": 20,
+          "position": 401
+        },
+        "endLoc": {
+          "line": 50,
+          "column": 9,
+          "position": 482
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/raw/page.tsx",
+        "start": 50,
+        "end": 58,
+        "startLoc": {
+          "line": 50,
+          "column": 16,
+          "position": 464
+        },
+        "endLoc": {
+          "line": 58,
+          "column": 2,
+          "position": 545
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 7,
+      "fragment": "const mapped = data.map((item) => {\n                const qty = (item.inventoryLots || []).reduce(\n                    (sum, lot) => sum + Number(lot.qtyOnHand || 0),\n                    0\n                );\n                const units =\n                    item.productVariant",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/products/page.tsx",
+        "start": 55,
+        "end": 61,
+        "startLoc": {
+          "line": 55,
+          "column": 13,
+          "position": 551
+        },
+        "endLoc": {
+          "line": 61,
+          "column": 15,
+          "position": 633
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/raw/page.tsx",
+        "start": 74,
+        "end": 80,
+        "startLoc": {
+          "line": 74,
+          "column": 13,
+          "position": 736
+        },
+        "endLoc": {
+          "line": 80,
+          "column": 12,
+          "position": 818
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 65,
+      "fragment": ",\n                };\n            });\n\n            setProducts(mapped);\n        }\n\n        load();\n\n        return () => {\n            mounted = false;\n        };\n    }, []);\n\n    const visible = useMemo(() => {\n        const term = search.trim().toLowerCase();\n        const list = products.filter((item) =>\n            item.name.toLowerCase().includes(term)\n        );\n\n        return [...list].sort((a, b) => {\n            if (sort.value === \"qty-desc\") return Number(b.quantity) - Number(a.quantity);\n            if (sort.value === \"qty-asc\") return Number(a.quantity) - Number(b.quantity);\n            return a.name.localeCompare(b.name, \"es\");\n        });\n    }, [products, search, sort]);\n\n    return (\n        <div className={styles.wrapper}>\n            <h1 className={styles.title}>Inventario</h1>\n\n            <HeaderNavigator tabs={inventoryTabs} variant=\"full\" />\n\n            <div className={styles.toolbar}>\n                <div className={styles.search}>\n                    <Search size={20} className={styles.searchIcon} />\n                    <input\n                        type=\"text\"\n                        placeholder=\"Buscar elementos\"\n                        value={search}\n                        onChange={(e) => setSearch(e.target.value)}\n                    />\n                </div>\n\n                <FilterButton\n                    title=\"Ordenar\"\n                    options={inventorySortOptions}\n                    onChange={setSort}\n                    variant=\"outline\"\n                />\n            </div>\n\n            <div className={styles.cardList}>\n                {visible.map((item) => (\n                    <ProductCard\n                        photo={item.image}\n                        key={item.id}\n                        {...item}\n                        onClick={() => router.push(`/inventory/details/${item.id}`)}\n                    />\n                ))}\n\n                {visible.length === 0 && (\n                    <p className={styles.noResults}>\n                        Ningún",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/products/page.tsx",
+        "start": 71,
+        "end": 135,
+        "startLoc": {
+          "line": 71,
+          "column": 6,
+          "position": 753
+        },
+        "endLoc": {
+          "line": 135,
+          "column": 7,
+          "position": 1305
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/raw/page.tsx",
+        "start": 105,
+        "end": 169,
+        "startLoc": {
+          "line": 105,
+          "column": 5,
+          "position": 1098
+        },
+        "endLoc": {
+          "line": 169,
+          "column": 8,
+          "position": 1650
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 31,
+      "fragment": ".id}>\n                    {option.name}\n                  </option>\n                ))\n              )}\n            </select>\n          </div>\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"imagen\">\n            Imagen (URL) <span className={styles.optional}>· opcional</span>\n          </label>\n          <input\n            id=\"imagen\"\n            type=\"url\"\n            className={styles.input}\n            placeholder=\"https://ejemplo.com/imagen.jpg\"\n            value={image}\n            onChange={(e) => setImage(e.target.value)}\n          />\n          {!!image.trim() && (\n            <div className={styles.preview}>\n              <img className={styles.previewImg} src={image.trim()} alt=\"\" />\n              <p className={styles.previewText}>Vista previa</p>\n            </div>\n          )}\n        </div>\n      </section>\n\n      <div className={styles.info",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 233,
+        "end": 263,
+        "startLoc": {
+          "line": 233,
+          "column": 7,
+          "position": 2184
+        },
+        "endLoc": {
+          "line": 263,
+          "column": 5,
+          "position": 2448
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-raw-material/page.tsx",
+        "start": 267,
+        "end": 297,
+        "startLoc": {
+          "line": 267,
+          "column": 5,
+          "position": 2300
+        },
+        "endLoc": {
+          "line": 297,
+          "column": 6,
+          "position": 2569
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 17,
+      "fragment": "\"\n              type=\"number\"\n              inputMode=\"decimal\"\n              min=\"0\"\n              className={styles.input}\n              placeholder=\"0\"\n              value={quantity}\n              onChange={(e) => setQuantity(e.target.value)}\n            />\n            <select\n              className={styles.select}\n              value={defaultUnitId ?? \"\"}\n              onChange={(e) => setDefaultUnitId(Number(e.target.value))}\n              disabled={unitOptions.length === 0}\n              aria-label=\"Unidades\"\n            >\n              {unitOptions",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 213,
+        "end": 229,
+        "startLoc": {
+          "line": 213,
+          "column": 9,
+          "position": 1994
+        },
+        "endLoc": {
+          "line": 229,
+          "column": 12,
+          "position": 2120
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-raw-material/page.tsx",
+        "start": 245,
+        "end": 261,
+        "startLoc": {
+          "line": 245,
+          "column": 6,
+          "position": 2082
+        },
+        "endLoc": {
+          "line": 261,
+          "column": 13,
+          "position": 2210
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 30,
+      "fragment": ".name}\n                  </option>\n                ))\n              )}\n            </select>\n          </div>\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"imagen\">\n            Imagen (URL) <span className={styles.optional}>· opcional</span>\n          </label>\n          <input\n            id=\"imagen\"\n            type=\"url\"\n            className={styles.input}\n            placeholder=\"https://ejemplo.com/imagen.jpg\"\n            value={image}\n            onChange={(e) => setImage(e.target.value)}\n          />\n          {!!image.trim() && (\n            <div className={styles.preview}>\n              <img className={styles.previewImg} src={image.trim()} alt=\"\" />\n              <p className={styles.previewText}>Vista previa</p>\n            </div>\n          )}\n        </div>\n      </section>\n\n      <",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 234,
+        "end": 263,
+        "startLoc": {
+          "line": 234,
+          "column": 7,
+          "position": 2192
+        },
+        "endLoc": {
+          "line": 263,
+          "column": 2,
+          "position": 2440
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-raw-material/page.tsx",
+        "start": 268,
+        "end": 297,
+        "startLoc": {
+          "line": 268,
+          "column": 5,
+          "position": 2308
+        },
+        "endLoc": {
+          "line": 297,
+          "column": 2,
+          "position": 2556
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 19,
+      "fragment": ">\n\n      {error ? <p className={styles.error}>{error}</p> : null}\n\n      <div className={styles.actions}>\n        <button\n          type=\"button\"\n          className={styles.cancel}\n          onClick={() => router.push(\"/inventory/products\")}\n        >\n          Cancelar\n        </button>\n        <button\n          type=\"button\"\n          className={styles.submit}\n          onClick={handleSubmit}\n          disabled={loading}\n        >\n          {loading ? \"Guardando...\" : \"Registrar producto\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 283,
+        "end": 301,
+        "startLoc": {
+          "line": 283,
+          "column": 4,
+          "position": 2708
+        },
+        "endLoc": {
+          "line": 301,
+          "column": 21,
+          "position": 2839
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-raw-material/page.tsx",
+        "start": 295,
+        "end": 313,
+        "startLoc": {
+          "line": 295,
+          "column": 8,
+          "position": 2552
+        },
+        "endLoc": {
+          "line": 313,
+          "column": 26,
+          "position": 2683
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 25,
+      "fragment": "}}\n          >\n            <option value=\"\">Seleccionar...</option>\n            {categories.map((category) => (\n              <option key={category.id} value={category.id}>\n                {category.name}\n              </option>\n            ))}\n          </select>\n\n          {showCreateCategory ? (\n            <div className={styles.codeRow}>\n              <input\n                type=\"text\"\n                className={styles.input}\n                placeholder=\"Nueva categoría\"\n                aria-label=\"Nombre de la nueva categoría\"\n                value={newCategoryName}\n                onChange={(e) => setNewCategoryName(e.target.value)}\n              />\n              <button\n                type=\"button\"\n                className={styles.inlineButton}\n                onClick={handleCreateCategory}\n                disabled={creatingCategory",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 206,
+        "end": 230,
+        "startLoc": {
+          "line": 206,
+          "column": 13,
+          "position": 1951
+        },
+        "endLoc": {
+          "line": 230,
+          "column": 17,
+          "position": 2134
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 500,
+        "end": 530,
+        "startLoc": {
+          "line": 500,
+          "column": 21,
+          "position": 4588
+        },
+        "endLoc": {
+          "line": 530,
+          "column": 7,
+          "position": 4812
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 30,
+      "fragment": ")}\n            >\n              + Crear categoría\n            </button>\n          )}\n        </div>\n      </section>\n\n      <p className={styles.sectionLabel}>Datos del producto</p>\n\n      <section className={styles.card}>\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"nombre\">\n            Nombre\n          </label>\n          <input\n            id=\"nombre\"\n            type=\"text\"\n            className={styles.input}\n            placeholder=\"Ej. Harina de mezquite\"\n            value={name}\n            onChange={(e) => setName(e.target.value)}\n          />\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"sku\">\n            SKU\n          </label>\n          <div className={styles.codeRow",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 239,
+        "end": 268,
+        "startLoc": {
+          "line": 239,
+          "column": 5,
+          "position": 2198
+        },
+        "endLoc": {
+          "line": 268,
+          "column": 8,
+          "position": 2417
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 169,
+        "end": 200,
+        "startLoc": {
+          "line": 169,
+          "column": 30,
+          "position": 1660
+        },
+        "endLoc": {
+          "line": 200,
+          "column": 6,
+          "position": 1889
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 57,
+      "fragment": "}\n          >\n            <option value=\"\">Sin definir</option>\n            {units.map((unit) => (\n              <option key={unit.id} value={unit.id}>\n                {unit.name}\n              </option>\n            ))}\n          </select>\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"imagen\">\n            Imagen (URL) <span className={styles.optional}>· opcional</span>\n          </label>\n          <input\n            id=\"imagen\"\n            type=\"url\"\n            className={styles.input}\n            placeholder=\"https://ejemplo.com/imagen.jpg\"\n            value={image}\n            onChange={(e) => setImage(e.target.value)}\n          />\n          {!!image.trim() && (\n            <div className={styles.preview}>\n              <img className={styles.previewImg} src={image.trim()} alt=\"\" />\n              <p className={styles.previewText}>Vista previa</p>\n            </div>\n          )}\n        </div>\n      </section>\n\n      <div className={styles.info} role=\"note\">\n        <Info size={18} className={styles.infoIcon} />\n        <div className={styles.infoBody}>\n          <p className={styles.infoTitle}>¿Cómo se genera el SKU?</p>\n          <p className={styles.infoText}>\n            {skuHint ??\n              (skuPrefix\n                ? `3 letras de la categoría (\"${skuPrefix}\") seguidas de un consecutivo de 3 dígitos: ${skuPrefix}001, ${skuPrefix}002, ...`\n                : \"3 letras de la categoría seguidas de un consecutivo de 3 dígitos. Por ejemplo, Harina genera HAR001, HAR002, ...\")}\n          </p>\n          <p className={styles.infoText}>\n            Selecciona la categoría y pulsa <strong>Generar</strong> para\n            obtener el siguiente SKU disponible. El SKU no se escribe a mano:\n            si cambias la categoría, se borra y hay que generarlo de nuevo.\n          </p>\n        </div>\n      </div>\n\n      {error ? <p className={styles.error}>{error}</p> : null}\n\n      <div className={styles.actions}>\n        <button\n          type=\"button\"\n          className={styles.cancel}\n          onClick={() => router.push(\"/inventory/new-product\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 297,
+        "end": 353,
+        "startLoc": {
+          "line": 297,
+          "column": 2,
+          "position": 2645
+        },
+        "endLoc": {
+          "line": 353,
+          "column": 25,
+          "position": 3251
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-raw-material/page.tsx",
+        "start": 258,
+        "end": 291,
+        "startLoc": {
+          "line": 258,
+          "column": 2,
+          "position": 2198
+        },
+        "endLoc": {
+          "line": 291,
+          "column": 22,
+          "position": 2783
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 7,
+      "fragment": "},\n        credentials: \"include\",\n        body: JSON.stringify(payload),\n      });\n      if (!response.ok) {\n        const body = await response.json().catch(() => null);\n        throw new Error(body?.error",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 160,
+        "end": 166,
+        "startLoc": {
+          "line": 160,
+          "column": 2,
+          "position": 1567
+        },
+        "endLoc": {
+          "line": 166,
+          "column": 6,
+          "position": 1642
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-raw-material/page.tsx",
+        "start": 136,
+        "end": 145,
+        "startLoc": {
+          "line": 136,
+          "column": 9,
+          "position": 1184
+        },
+        "endLoc": {
+          "line": 145,
+          "column": 8,
+          "position": 1263
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 13,
+      "fragment": ">\n            <option value=\"\">Seleccionar...</option>\n            {categories.map((category) => (\n              <option key={category.id} value={category.id}>\n                {category.name}\n              </option>\n            ))}\n          </select>\n\n          {showCreateCategory ? (\n            <div className={styles.codeRow}>\n              <input\n                ",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 207,
+        "end": 219,
+        "startLoc": {
+          "line": 207,
+          "column": 11,
+          "position": 1954
+        },
+        "endLoc": {
+          "line": 219,
+          "column": 17,
+          "position": 2053
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/new-process/page.tsx",
+        "start": 501,
+        "end": 512,
+        "startLoc": {
+          "line": 501,
+          "column": 19,
+          "position": 4591
+        },
+        "endLoc": {
+          "line": 512,
+          "column": 25,
+          "position": 4689
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 15,
+      "fragment": "</div>\n      </section>\n\n      <p className={styles.sectionLabel}>Datos del producto</p>\n\n      <section className={styles.card}>\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"nombre\">\n            Nombre\n          </label>\n          <input\n            id=\"nombre\"\n            type=\"text\"\n            className={styles.input}\n            placeholder=\"Ej. Harina de mezquite",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 244,
+        "end": 258,
+        "startLoc": {
+          "line": 244,
+          "column": 9,
+          "position": 2220
+        },
+        "endLoc": {
+          "line": 258,
+          "column": 23,
+          "position": 2332
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 173,
+        "end": 187,
+        "startLoc": {
+          "line": 173,
+          "column": 9,
+          "position": 1680
+        },
+        "endLoc": {
+          "line": 187,
+          "column": 22,
+          "position": 1792
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 28,
+      "fragment": ">\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"imagen\">\n            Imagen (URL) <span className={styles.optional}>· opcional</span>\n          </label>\n          <input\n            id=\"imagen\"\n            type=\"url\"\n            className={styles.input}\n            placeholder=\"https://ejemplo.com/imagen.jpg\"\n            value={image}\n            onChange={(e) => setImage(e.target.value)}\n          />\n          {!!image.trim() && (\n            <div className={styles.preview}>\n              <img className={styles.previewImg} src={image.trim()} alt=\"\" />\n              <p className={styles.previewText}>Vista previa</p>\n            </div>\n          )}\n        </div>\n      </section>\n\n      <div className={styles.info} role=\"note\">\n        <Info size={18} className={styles.infoIcon} />\n        <div className={styles.infoBody}>\n          <p className={styles.infoTitle}>¿",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 305,
+        "end": 332,
+        "startLoc": {
+          "line": 305,
+          "column": 7,
+          "position": 2720
+        },
+        "endLoc": {
+          "line": 332,
+          "column": 2,
+          "position": 3006
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-raw-material/page.tsx",
+        "start": 273,
+        "end": 266,
+        "startLoc": {
+          "line": 273,
+          "column": 4,
+          "position": 2333
+        },
+        "endLoc": {
+          "line": 266,
+          "column": 4,
+          "position": 2503
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 22,
+      "fragment": ".\n          </p>\n        </div>\n      </div>\n\n      {error ? <p className={styles.error}>{error}</p> : null}\n\n      <div className={styles.actions}>\n        <button\n          type=\"button\"\n          className={styles.cancel}\n          onClick={() => router.push(\"/inventory/new-product\")}\n        >\n          Cancelar\n        </button>\n        <button\n          type=\"button\"\n          className={styles.submit}\n          onClick={handleSubmit}\n          disabled={loading}\n        >\n          {loading ? \"Guardando...\" : \"Registrar producto base\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/inventory/new-base-product/page.tsx",
+        "start": 342,
+        "end": 363,
+        "startLoc": {
+          "line": 342,
+          "column": 6,
+          "position": 3161
+        },
+        "endLoc": {
+          "line": 363,
+          "column": 26,
+          "position": 3307
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 280,
+        "end": 313,
+        "startLoc": {
+          "line": 280,
+          "column": 2,
+          "position": 2693
+        },
+        "endLoc": {
+          "line": 313,
+          "column": 26,
+          "position": 2683
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 8,
+      "fragment": "(req: NextRequest) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n  try {\n    const body = await req.json();\n    const { userId",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/users/route.ts",
+        "start": 162,
+        "end": 169,
+        "startLoc": {
+          "line": 162,
+          "column": 4,
+          "position": 1539
+        },
+        "endLoc": {
+          "line": 169,
+          "column": 7,
+          "position": 1625
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/users/route.ts",
+        "start": 56,
+        "end": 64,
+        "startLoc": {
+          "line": 56,
+          "column": 5,
+          "position": 618
+        },
+        "endLoc": {
+          "line": 64,
+          "column": 9,
+          "position": 705
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 12,
+      "fragment": ", \"fetch\", error);\n  }\n}\n\nexport async function POST(request: NextRequest) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n\n  const body = await request.json();\n  const result = productVariantWithStockSchema",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/product-variants/route.ts",
+        "start": 65,
+        "end": 76,
+        "startLoc": {
+          "line": 65,
+          "column": 19,
+          "position": 581
+        },
+        "endLoc": {
+          "line": 76,
+          "column": 30,
+          "position": 687
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/raw-materials/route.ts",
+        "start": 29,
+        "end": 41,
+        "startLoc": {
+          "line": 29,
+          "column": 16,
+          "position": 280
+        },
+        "endLoc": {
+          "line": 41,
+          "column": 27,
+          "position": 387
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 11,
+      "fragment": ".defaultUnitId,\n          receivedAt: receivedAt ? new Date(receivedAt) : new Date(),\n        },\n      });\n\n      await prisma.inventoryMovement.create({\n        data: {\n          inventoryLotId: lot.id,\n          direction: MovementDirection.IN,\n          qty: initialStock,\n          unitId: productVariantData",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/product-variants/route.ts",
+        "start": 111,
+        "end": 121,
+        "startLoc": {
+          "line": 111,
+          "column": 19,
+          "position": 1007
+        },
+        "endLoc": {
+          "line": 121,
+          "column": 19,
+          "position": 1091
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/raw-materials/route.ts",
+        "start": 73,
+        "end": 83,
+        "startLoc": {
+          "line": 73,
+          "column": 12,
+          "position": 645
+        },
+        "endLoc": {
+          "line": 83,
+          "column": 12,
+          "position": 729
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 13,
+      "fragment": "} from \"@/lib/schemas\";\nimport { serverError, validationError } from \"@/utils/responses\";\nimport { verifySession } from \"@/lib/session\";\n\nexport async function POST(request: NextRequest) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n\n  try {\n    const body = await request.json();\n    const result = productCategorySchema",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/product-categories/route.ts",
+        "start": 3,
+        "end": 15,
+        "startLoc": {
+          "line": 3,
+          "column": 2,
+          "position": 31
+        },
+        "endLoc": {
+          "line": 15,
+          "column": 22,
+          "position": 164
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/products/route.ts",
+        "start": 3,
+        "end": 15,
+        "startLoc": {
+          "line": 3,
+          "column": 2,
+          "position": 31
+        },
+        "endLoc": {
+          "line": 15,
+          "column": 14,
+          "position": 164
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 8,
+      "fragment": "export async function POST(request: NextRequest) {\n  const payload = await verifySession();\n  if (!payload?.isAdmin) {\n    return new NextResponse(null, { status: 403 });\n  }\n  try {\n    const body = await request.json();\n    const result = processTemplateSchema",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/api/process-templates/route.ts",
+        "start": 30,
+        "end": 37,
+        "startLoc": {
+          "line": 30,
+          "column": 1,
+          "position": 301
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 22,
+          "position": 396
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/api/products/route.ts",
+        "start": 7,
+        "end": 15,
+        "startLoc": {
+          "line": 7,
+          "column": 1,
+          "position": 68
+        },
+        "endLoc": {
+          "line": 15,
+          "column": 14,
+          "position": 164
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 18,
+      "fragment": ".map((run) => {\n        const orderedSteps = [...(run.stepExecutions || [])];\n        const allStepsDone =\n          orderedSteps.length > 0 &&\n          orderedSteps.every((step) => step.status === \"DONE\");\n        const currentStepIndex = orderedSteps.findIndex(\n          (step) =>\n            step.status === \"IN_PROGRESS\" ||\n            step.status === \"PENDING\" ||\n            step.status === \"BLOCKED\"\n        );\n        const safeIndex = currentStepIndex >= 0 ? currentStepIndex : 0;\n        const currentStep = orderedSteps[safeIndex];\n        const openRoute = allStepsDone\n          ? `/process-control/new-production/${run.productVariant?.productId}/${run.productVariantId}/results?runId=${run.id}`\n          : `/process-control/new-production/${run.productVariant?.productId}/${run.productVariantId}/${safeIndex + 1}?templateId=${run.processTemplateId}`;\n\n        return",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/process-control/page.tsx",
+        "start": 48,
+        "end": 65,
+        "startLoc": {
+          "line": 48,
+          "column": 5,
+          "position": 462
+        },
+        "endLoc": {
+          "line": 65,
+          "column": 7,
+          "position": 694
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/process-control/pending-tasks/page.tsx",
+        "start": 41,
+        "end": 57,
+        "startLoc": {
+          "line": 41,
+          "column": 5,
+          "position": 467
+        },
+        "endLoc": {
+          "line": 57,
+          "column": 6,
+          "position": 698
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 24,
+      "fragment": "}> · {r.lote}</span>\n                      </span>\n\n                      <span className={styles.meta}>\n                        <span className={styles.metaItem}>\n                          <Calendar size={14} className={styles.metaIcon} />\n                          {formatoFecha(r.fecha)}\n                        </span>\n\n                        {formatoDuracion(r.duracionMin) && (\n                          <span className={styles.metaItem}>\n                            <Clock size={14} className={styles.metaIcon} />\n                            {formatoDuracion(r.duracionMin)}\n                          </span>\n                        )}\n\n                        <span className={styles.metaItem}>\n                          <User size={14} className={styles.metaIcon} />\n                          {r.usuario}\n                        </span>\n                      </span>\n                    </span>\n\n                    <ChevronRight size={18",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/logbook/page.tsx",
+        "start": 264,
+        "end": 287,
+        "startLoc": {
+          "line": 264,
+          "column": 8,
+          "position": 2911
+        },
+        "endLoc": {
+          "line": 287,
+          "column": 3,
+          "position": 3122
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/logbook/detail-process/page.tsx",
+        "start": 233,
+        "end": 264,
+        "startLoc": {
+          "line": 233,
+          "column": 5,
+          "position": 2644
+        },
+        "endLoc": {
+          "line": 264,
+          "column": 7,
+          "position": 2942
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 9,
+      "fragment": "(min: number | null) {\n  if (min === null || Number.isNaN(min)) return null;\n  const h = Math.floor(min / 60);\n  const m = Math.round(min % 60);\n  if (h === 0) return `${m} min`;\n  return m === 0 ? `${h} h` : `${h} h ${m.toString().padStart(2, \"0\")} min`;\n}\n\nconst",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/logbook/page.tsx",
+        "start": 54,
+        "end": 62,
+        "startLoc": {
+          "line": 54,
+          "column": 16,
+          "position": 509
+        },
+        "endLoc": {
+          "line": 62,
+          "column": 6,
+          "position": 650
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/logbook/detail-process/page.tsx",
+        "start": 21,
+        "end": 29,
+        "startLoc": {
+          "line": 21,
+          "column": 9,
+          "position": 201
+        },
+        "endLoc": {
+          "line": 29,
+          "column": 9,
+          "position": 342
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 12,
+      "fragment": "useEffect(() => {\n    let mounted = true;\n\n    async function loadSession() {\n      try {\n        const response = await fetch(\"/api/users/me\", { credentials: \"include\" });\n        if (!response.ok) return;\n        const data = await response.json();\n        if (!mounted) return;\n        setIsAdminMode(!!data.isAdmin);\n        setCurrentUser(data.worker?.fullName ?? data.email ?? \"\");\n        if",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/logbook/page.tsx",
+        "start": 87,
+        "end": 98,
+        "startLoc": {
+          "line": 87,
+          "column": 3,
+          "position": 1069
+        },
+        "endLoc": {
+          "line": 98,
+          "column": 3,
+          "position": 1206
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/logbook/detail-process/page.tsx",
+        "start": 110,
+        "end": 121,
+        "startLoc": {
+          "line": 110,
+          "column": 2,
+          "position": 1227
+        },
+        "endLoc": {
+          "line": 121,
+          "column": 2,
+          "position": 1364
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 34,
+      "fragment": "}\n              >\n                Cambiar foto\n              </Button>\n            </div>\n          </div>\n        </div>\n      </section>\n\n      <section className={styles.card}>\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"nombre\">\n            Nombre\n          </label>\n          <input\n            id=\"nombre\"\n            type=\"text\"\n            className={styles.input}\n            placeholder=\"Nombre\"\n            value={name}\n            onChange={(e) => setName(e.target.value)}\n          />\n        </div>\n\n        <div className={styles.field}>\n          <label className={styles.label} htmlFor=\"apellido\">\n            Apellido\n          </label>\n          <input\n            id=\"apellido\"\n            type=\"text\"\n            className={styles.input}\n            placeholder=\"Apellido\"\n            value={lastName",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/edit_user/page.tsx",
+        "start": 229,
+        "end": 262,
+        "startLoc": {
+          "line": 229,
+          "column": 23,
+          "position": 1922
+        },
+        "endLoc": {
+          "line": 262,
+          "column": 9,
+          "position": 2150
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/inventory/new-product/page.tsx",
+        "start": 176,
+        "end": 202,
+        "startLoc": {
+          "line": 176,
+          "column": 13,
+          "position": 1700
+        },
+        "endLoc": {
+          "line": 202,
+          "column": 13,
+          "position": 1901
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 17,
+      "fragment": ");\n\n  useEffect(() => {\n    let mounted = true;\n\n    async function loadProfile() {\n      try {\n        const response = await fetch(\"/api/users/me\", { credentials: \"include\" });\n        if (!response.ok) {\n          router.push(\"/login\");\n          return;\n        }\n\n        const authUser = await response.json();\n        if (!mounted) return;\n\n        const",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/edit_user/page.tsx",
+        "start": 34,
+        "end": 50,
+        "startLoc": {
+          "line": 34,
+          "column": 6,
+          "position": 441
+        },
+        "endLoc": {
+          "line": 50,
+          "column": 6,
+          "position": 565
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/user/page.tsx",
+        "start": 23,
+        "end": 39,
+        "startLoc": {
+          "line": 23,
+          "column": 5,
+          "position": 232
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 8,
+          "position": 356
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 19,
+      "fragment": "(e.target.value)}\n                  />\n                  <button\n                    type=\"button\"\n                    className={styles.reveal}\n                    onClick={() => setShowPassword(!showPassword)}\n                    aria-label={showPassword ? \"Ocultar contraseña\" : \"Mostrar contraseña\"}\n                  >\n                    {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}\n                  </button>\n                </div>\n                {tempPasswordTooShort && (\n                  <p role=\"alert\" style={{ color: \"#b42318\", fontSize: \"0.84rem\", margin: \"2px 0 0\" }}>\n                    La contraseña debe tener al menos 8 caracteres.\n                  </p>\n                )}\n              </div>\n\n              <div className={styles",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/create_user/page.tsx",
+        "start": 632,
+        "end": 650,
+        "startLoc": {
+          "line": 632,
+          "column": 16,
+          "position": 5471
+        },
+        "endLoc": {
+          "line": 650,
+          "column": 7,
+          "position": 5652
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/create_user/page.tsx",
+        "start": 486,
+        "end": 504,
+        "startLoc": {
+          "line": 486,
+          "column": 16,
+          "position": 4109
+        },
+        "endLoc": {
+          "line": 504,
+          "column": 2,
+          "position": 4300
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 10,
+      "fragment": "),\n      });\n\n      const data = await response.json().catch(() => ({}));\n\n      if (!response.ok) {\n        setNotificationModal({\n          open: true,\n          title: \"Error\",\n          message: data.error || \"No se pudieron guardar los cambios en el servidor.\"",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/app/create_user/page.tsx",
+        "start": 289,
+        "end": 298,
+        "startLoc": {
+          "line": 289,
+          "column": 2,
+          "position": 2682
+        },
+        "endLoc": {
+          "line": 298,
+          "column": 53,
+          "position": 2762
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/create_user/page.tsx",
+        "start": 210,
+        "end": 219,
+        "startLoc": {
+          "line": 210,
+          "column": 12,
+          "position": 2089
+        },
+        "endLoc": {
+          "line": 219,
+          "column": 35,
+          "position": 2169
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 12,
+      "fragment": ").int(typeError(\"idealDurationMin\", \"int\")).optional().nullable(),\n            requiresInput: z.boolean(typeError(\"requiresInput\", \"boolean\")).optional(),\n            instructions: z.string(typeError(\"instructions\", \"string\")).optional().nullable(),\n            materials: z.array(\n                z.strictObject({\n                    rawMaterialId: z.number(requiredError(\"rawMaterialId\")).int(typeError(\"rawMaterialId\", \"int\")),\n                    qtyPerUnitOutput: z.number(requiredError(\"qtyPerUnitOutput\")).positive(\"qtyPerUnitOutput must be positive.\"),\n                    unitId: z.number(requiredError(\"unitId\")).int(typeError(\"unitId\", \"int\")),\n                })\n            ).optional()\n        })\n    )",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 100,
+        "end": 111,
+        "startLoc": {
+          "line": 100,
+          "column": 2,
+          "position": 1149
+        },
+        "endLoc": {
+          "line": 111,
+          "column": 2,
+          "position": 1323
+        }
+      },
+      "secondFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 80,
+        "end": 92,
+        "startLoc": {
+          "line": 80,
+          "column": 2,
+          "position": 811
+        },
+        "endLoc": {
+          "line": 92,
+          "column": 7,
+          "position": 984
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 6,
+      "fragment": ").int(typeError(\"defaultUnitId\", \"int\")).optional().nullable(),\n    imageUrl: z.string(typeError(\"imageUrl\", \"string\")).optional().nullable(),\n    isActive: z.boolean(typeError(\"isActive\", \"boolean\")).optional()\n})\n\nexport const productVariantSchema",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 186,
+        "end": 191,
+        "startLoc": {
+          "line": 186,
+          "column": 2,
+          "position": 2693
+        },
+        "endLoc": {
+          "line": 191,
+          "column": 21,
+          "position": 2770
+        }
+      },
+      "secondFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 171,
+        "end": 176,
+        "startLoc": {
+          "line": 171,
+          "column": 2,
+          "position": 2431
+        },
+        "endLoc": {
+          "line": 176,
+          "column": 22,
+          "position": 2508
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 7,
+      "fragment": "),\n    defaultUnitId: z.number(typeError(\"defaultUnitId\", \"int\")).int(typeError(\"defaultUnitId\", \"int\")).optional().nullable(),\n    imageUrl: z.string(typeError(\"imageUrl\", \"string\")).optional().nullable(),\n    isActive: z.boolean(typeError(\"isActive\", \"boolean\")).optional()\n})\n\nexport const productVariantWithStockSchema",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 196,
+        "end": 202,
+        "startLoc": {
+          "line": 196,
+          "column": 2,
+          "position": 2909
+        },
+        "endLoc": {
+          "line": 202,
+          "column": 30,
+          "position": 3004
+        }
+      },
+      "secondFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 185,
+        "end": 176,
+        "startLoc": {
+          "line": 185,
+          "column": 24,
+          "position": 2675
+        },
+        "endLoc": {
+          "line": 176,
+          "column": 22,
+          "position": 2508
+        }
+      }
+    },
+    {
+      "format": "typescript",
+      "lines": 6,
+      "fragment": "= z.strictObject({\n  fullName: z.string(requiredError(\"fullName\")).min(1, \"fullName cannot be empty.\"),\n  roleId: z.int(typeError(\"roleId\", \"int\")).optional().nullable(),\n  phone: z.string(typeError(\"phone\", \"string\")).optional().nullable(),\n  profilePhotoUrl: z.string(typeError(\"profilePhotoUrl\", \"string\")).optional().nullable(),\n  isActive: z.boolean(typeError(\"isActive\", \"boolean\")).optional(),",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 255,
+        "end": 260,
+        "startLoc": {
+          "line": 255,
+          "column": 2,
+          "position": 3832
+        },
+        "endLoc": {
+          "line": 260,
+          "column": 2,
+          "position": 3961
+        }
+      },
+      "secondFile": {
+        "name": "../src/lib/schemas.ts",
+        "start": 237,
+        "end": 243,
+        "startLoc": {
+          "line": 237,
+          "column": 2,
+          "position": 3578
+        },
+        "endLoc": {
+          "line": 243,
+          "column": 2,
+          "position": 3708
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 16,
+      "fragment": ">\n            {delivered ? (\n              <>\n                <CheckCircle2 size={13} strokeWidth={2.4} />\n                <span>Entregado</span>\n              </>\n            ) : (\n              <>\n                <Clock size={13} strokeWidth={2.4} />\n                <span>Pendiente</span>\n              </>\n            )}\n          </span>\n        </div>\n\n        <",
+      "tokens": 0,
+      "firstFile": {
+        "name": "../src/components/OrderCard.tsx",
+        "start": 40,
+        "end": 55,
+        "startLoc": {
+          "line": 40,
+          "column": 11,
+          "position": 375
+        },
+        "endLoc": {
+          "line": 55,
+          "column": 2,
+          "position": 480
+        }
+      },
+      "secondFile": {
+        "name": "../src/app/orders/deliveries/[orderId]/page.tsx",
+        "start": 141,
+        "end": 155,
+        "startLoc": {
+          "line": 141,
+          "column": 13,
+          "position": 1369
+        },
+        "endLoc": {
+          "line": 155,
+          "column": 3,
+          "position": 1473
+        }
+      }
+    }
+  ]
+}

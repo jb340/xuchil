@@ -1,0 +1,740 @@
+{
+  "uid": "xuchil-k6",
+  "title": "Xuchil — Rendimiento y Observabilidad (k6 + Telegraf)",
+  "tags": [
+    "k6",
+    "sqa",
+    "xuchil"
+  ],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "refresh": "10s",
+  "templating": {
+    "list": [
+      {
+        "name": "testid",
+        "label": "Prueba",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "k6influx"
+        },
+        "query": "SHOW TAG VALUES FROM \"http_reqs\" WITH KEY = \"testid\"",
+        "refresh": 2,
+        "current": {},
+        "includeAll": false,
+        "multi": false
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "P95 global (ms)",
+      "type": "stat",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT percentile(\"value\", 95) FROM \"http_req_duration\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "P95",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 500
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value_and_name"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Tasa de error HTTP (%)",
+      "type": "stat",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 6,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT mean(\"value\")*100 FROM \"non_2xx_rate\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "Error %",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 1
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value_and_name"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Peticiones totales",
+      "type": "stat",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT count(\"value\") FROM \"http_reqs\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "Total",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value_and_name"
+      }
+    },
+    {
+      "id": 4,
+      "title": "VUs máximos",
+      "type": "stat",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 18,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT max(\"value\") FROM \"vus\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "VUs",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value_and_name"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Usuarios virtuales (VUs) vs. throughput (req/s)",
+      "type": "timeseries",
+      "description": "Carga inyectada y rendimiento efectivo R",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 4,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT max(\"value\") FROM \"vus\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "VUs",
+          "refId": "A"
+        },
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT sum(\"value\")/5 FROM \"http_reqs\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s) fill(0)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "Throughput req/s",
+          "refId": "B"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "mean",
+            "max"
+          ]
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Latencia http_req_duration — percentiles (ms)",
+      "type": "timeseries",
+      "description": "Línea roja: umbral de aceptación P95 < 500 ms",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 4,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT percentile(\"value\", 99) FROM \"http_req_duration\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "P99",
+          "refId": "A"
+        },
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT percentile(\"value\", 95) FROM \"http_req_duration\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "P95",
+          "refId": "B"
+        },
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT percentile(\"value\", 90) FROM \"http_req_duration\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "P90",
+          "refId": "C"
+        },
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT median(\"value\") FROM \"http_req_duration\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "P50",
+          "refId": "D"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true,
+            "thresholdsStyle": {
+              "mode": "line+area"
+            }
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 500
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "mean",
+            "max"
+          ]
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "P95 por endpoint (ms)",
+      "type": "timeseries",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 13,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT percentile(\"value\", 95) FROM \"http_req_duration\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter AND \"name\" != 'login' GROUP BY time(10s), \"name\" fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "$tag_name",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true,
+            "thresholdsStyle": {
+              "mode": "line+area"
+            }
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 500
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "mean",
+            "max"
+          ]
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Tasa de error HTTP (%) y respuestas por código",
+      "type": "timeseries",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "k6influx"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 13,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT mean(\"value\")*100 FROM \"non_2xx_rate\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "Error %",
+          "refId": "A"
+        },
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "k6influx"
+          },
+          "query": "SELECT count(\"value\")/5 FROM \"http_reqs\" WHERE \"testid\" =~ /^$testid$/ AND $timeFilter GROUP BY time(5s), \"status\" fill(0)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "HTTP $tag_status (req/s)",
+          "refId": "B"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true,
+            "thresholdsStyle": {
+              "mode": "line+area"
+            }
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 1
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "mean",
+            "max"
+          ]
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "CPU del contenedor app (%) — límite 1 vCPU = 100 %",
+      "type": "timeseries",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "telegrafinflux"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 22,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "telegrafinflux"
+          },
+          "query": "SELECT mean(\"usage_percent\") FROM \"docker_container_cpu\" WHERE \"container_name\" = 'xuchil-app' AND \"cpu\" = 'cpu-total' AND $timeFilter GROUP BY time(4s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "CPU app %",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true,
+            "thresholdsStyle": {
+              "mode": "line+area"
+            }
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "orange",
+                "value": 85
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "mean",
+            "max"
+          ]
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Memoria del contenedor app",
+      "type": "timeseries",
+      "description": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "telegrafinflux"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 22,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "telegrafinflux"
+          },
+          "query": "SELECT mean(\"usage\") - mean(\"cache\") FROM \"docker_container_mem\" WHERE \"container_name\" = 'xuchil-app' AND $timeFilter GROUP BY time(4s) fill(null)",
+          "rawQuery": true,
+          "resultFormat": "time_series",
+          "alias": "RSS app",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "bytes",
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "spanNulls": true
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "mean",
+            "max"
+          ]
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    }
+  ]
+}

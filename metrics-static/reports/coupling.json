@@ -1,0 +1,836 @@
+{
+  "modules": [
+    {
+      "module": "lib/db.ts",
+      "loc": 13,
+      "functions": 0,
+      "Ca": 38,
+      "Ce": 0,
+      "CeExt": 1,
+      "CBO": 39,
+      "entities": 0,
+      "entityList": [],
+      "I": 0,
+      "LCOM4": 0,
+      "dependents": 38
+    },
+    {
+      "module": "utils/responses.ts",
+      "loc": 22,
+      "functions": 4,
+      "Ca": 36,
+      "Ce": 0,
+      "CeExt": 2,
+      "CBO": 38,
+      "entities": 0,
+      "entityList": [],
+      "I": 0,
+      "LCOM4": 4,
+      "dependents": 36
+    },
+    {
+      "module": "lib/session.ts",
+      "loc": 143,
+      "functions": 7,
+      "Ca": 23,
+      "Ce": 1,
+      "CeExt": 3,
+      "CBO": 27,
+      "entities": 1,
+      "entityList": [
+        "authUser"
+      ],
+      "I": 0.04,
+      "LCOM4": 2,
+      "dependents": 23
+    },
+    {
+      "module": "lib/schemas.ts",
+      "loc": 293,
+      "functions": 3,
+      "Ca": 17,
+      "Ce": 0,
+      "CeExt": 1,
+      "CBO": 18,
+      "entities": 0,
+      "entityList": [],
+      "I": 0,
+      "LCOM4": 1,
+      "dependents": 17
+    },
+    {
+      "module": "app/api/step-executions/[stepId]/[action]/route.ts",
+      "loc": 275,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 5,
+      "CeExt": 3,
+      "CBO": 8,
+      "entities": 3,
+      "entityList": [
+        "processPause",
+        "processRun",
+        "stepExecution"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/raw-materials/route.ts",
+      "loc": 95,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 3,
+      "CBO": 7,
+      "entities": 4,
+      "entityList": [
+        "inventoryItem",
+        "inventoryLot",
+        "inventoryMovement",
+        "rawMaterial"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-runs/route.ts",
+      "loc": 63,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 3,
+      "CBO": 7,
+      "entities": 2,
+      "entityList": [
+        "processRun",
+        "processTemplate"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/product-variants/route.ts",
+      "loc": 133,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 2,
+      "CBO": 6,
+      "entities": 4,
+      "entityList": [
+        "inventoryItem",
+        "inventoryLot",
+        "inventoryMovement",
+        "productVariant"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-runs/[id]/reserve/route.ts",
+      "loc": 104,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 2,
+      "CBO": 6,
+      "entities": 3,
+      "entityList": [
+        "materialReservation",
+        "processRun",
+        "unit"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/users/route.ts",
+      "loc": 246,
+      "functions": 5,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 3,
+      "CBO": 6,
+      "entities": 2,
+      "entityList": [
+        "authUser",
+        "role"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/orders/[id]/status/route.ts",
+      "loc": 190,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 3,
+      "CBO": 5,
+      "entities": 4,
+      "entityList": [
+        "inventoryLot",
+        "inventoryMovement",
+        "order",
+        "unit"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/inventory/items/[id]/restock/route.ts",
+      "loc": 93,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 2,
+      "CBO": 5,
+      "entities": 3,
+      "entityList": [
+        "inventoryItem",
+        "inventoryLot",
+        "inventoryMovement"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/orders/[id]/route.ts",
+      "loc": 107,
+      "functions": 3,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 2,
+      "entityList": [
+        "order",
+        "orderItem"
+      ],
+      "I": 1,
+      "LCOM4": 3,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-templates/create-with-steps/route.ts",
+      "loc": 82,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 2,
+      "entityList": [
+        "processTemplate",
+        "productVariant"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/template-steps/[id]/route.ts",
+      "loc": 98,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 2,
+      "entityList": [
+        "stepRequiredMaterial",
+        "templateStep"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/users/me/route.ts",
+      "loc": 51,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 2,
+      "entityList": [
+        "authUser",
+        "worker"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/auth/login/route.ts",
+      "loc": 63,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 2,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "authUser"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/inventory/adjustments/route.ts",
+      "loc": 43,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "inventoryMovement"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/logbook/process-runs/route.ts",
+      "loc": 75,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 2,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "processRun"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-templates/[id]/route.ts",
+      "loc": 70,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "processTemplate"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-templates/route.ts",
+      "loc": 74,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "processTemplate"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/product-categories/route.ts",
+      "loc": 42,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "productCategory"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/products/route.ts",
+      "loc": 58,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "product"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/templates/[id]/steps/route.ts",
+      "loc": 62,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 4,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "templateStep"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "lib/availability.ts",
+      "loc": 82,
+      "functions": 2,
+      "Ca": 3,
+      "Ce": 1,
+      "CeExt": 1,
+      "CBO": 5,
+      "entities": 1,
+      "entityList": [
+        "rawMaterial"
+      ],
+      "I": 0.25,
+      "LCOM4": 1,
+      "dependents": 3
+    },
+    {
+      "module": "app/api/upload/route.ts",
+      "loc": 24,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 1,
+      "CeExt": 4,
+      "CBO": 5,
+      "entities": 0,
+      "entityList": [],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "lib/ordersClient.ts",
+      "loc": 99,
+      "functions": 6,
+      "Ca": 4,
+      "Ce": 1,
+      "CeExt": 0,
+      "CBO": 5,
+      "entities": 0,
+      "entityList": [],
+      "I": 0.2,
+      "LCOM4": 2,
+      "dependents": 4
+    },
+    {
+      "module": "app/api/process-runs/[id]/finish/route.ts",
+      "loc": 182,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 2,
+      "CBO": 4,
+      "entities": 5,
+      "entityList": [
+        "inventoryItem",
+        "inventoryLot",
+        "inventoryMovement",
+        "processRun",
+        "unit"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-runs/[id]/release/route.ts",
+      "loc": 34,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 2,
+      "CBO": 4,
+      "entities": 2,
+      "entityList": [
+        "materialReservation",
+        "processRun"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/products/next-sku/route.ts",
+      "loc": 70,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 1,
+      "CBO": 4,
+      "entities": 2,
+      "entityList": [
+        "product",
+        "productCategory"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/logbook/my-tasks/route.ts",
+      "loc": 64,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 1,
+      "CBO": 4,
+      "entities": 1,
+      "entityList": [
+        "stepExecution"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/logbook/process-runs/[id]/route.ts",
+      "loc": 47,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 1,
+      "CBO": 4,
+      "entities": 1,
+      "entityList": [
+        "processRun"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/orders/route.ts",
+      "loc": 66,
+      "functions": 2,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 1,
+      "CBO": 4,
+      "entities": 1,
+      "entityList": [
+        "order"
+      ],
+      "I": 1,
+      "LCOM4": 2,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-runs/pending/route.ts",
+      "loc": 44,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 2,
+      "CBO": 4,
+      "entities": 1,
+      "entityList": [
+        "processRun"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/raw-materials/next-code/route.ts",
+      "loc": 45,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 1,
+      "CBO": 4,
+      "entities": 1,
+      "entityList": [
+        "rawMaterial"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/users/[id]/route.ts",
+      "loc": 126,
+      "functions": 3,
+      "Ca": 0,
+      "Ce": 3,
+      "CeExt": 1,
+      "CBO": 4,
+      "entities": 1,
+      "entityList": [
+        "authUser"
+      ],
+      "I": 1,
+      "LCOM4": 3,
+      "dependents": 0
+    },
+    {
+      "module": "lib/consumption.ts",
+      "loc": 172,
+      "functions": 3,
+      "Ca": 1,
+      "Ce": 1,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 6,
+      "entityList": [
+        "inventoryItem",
+        "inventoryLot",
+        "inventoryMovement",
+        "materialReservation",
+        "stepMaterialUsage",
+        "unit"
+      ],
+      "I": 0.5,
+      "LCOM4": 1,
+      "dependents": 1
+    },
+    {
+      "module": "app/api/inventory/items/[id]/route.ts",
+      "loc": 44,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 1,
+      "entityList": [
+        "inventoryItem"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/inventory/lots/[id]/movements/route.ts",
+      "loc": 24,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 1,
+      "entityList": [
+        "inventoryMovement"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/inventory/summary/route.ts",
+      "loc": 40,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 1,
+      "entityList": [
+        "inventoryItem"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/logbook/tasks/[id]/route.ts",
+      "loc": 34,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 1,
+      "entityList": [
+        "stepExecution"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/process-runs/[id]/route.ts",
+      "loc": 34,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 1,
+      "entityList": [
+        "processRun"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/units/route.ts",
+      "loc": 27,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 1,
+      "entityList": [
+        "unit"
+      ],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "lib/code-sequences.ts",
+      "loc": 28,
+      "functions": 1,
+      "Ca": 2,
+      "Ce": 0,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 1,
+      "entityList": [
+        "codeSequence"
+      ],
+      "I": 0,
+      "LCOM4": 1,
+      "dependents": 2
+    },
+    {
+      "module": "app/api/auth/logout/route.ts",
+      "loc": 12,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 0,
+      "entityList": [],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/raw-materials/availability/route.ts",
+      "loc": 22,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 2,
+      "CeExt": 1,
+      "CBO": 3,
+      "entities": 0,
+      "entityList": [],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "proxy.ts",
+      "loc": 59,
+      "functions": 3,
+      "Ca": 0,
+      "Ce": 1,
+      "CeExt": 2,
+      "CBO": 3,
+      "entities": 0,
+      "entityList": [],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/health/route.ts",
+      "loc": 22,
+      "functions": 1,
+      "Ca": 0,
+      "Ce": 1,
+      "CeExt": 1,
+      "CBO": 2,
+      "entities": 0,
+      "entityList": [],
+      "I": 1,
+      "LCOM4": 1,
+      "dependents": 0
+    },
+    {
+      "module": "app/api/logbook.ts",
+      "loc": 96,
+      "functions": 6,
+      "Ca": 2,
+      "Ce": 0,
+      "CeExt": 0,
+      "CBO": 2,
+      "entities": 0,
+      "entityList": [],
+      "I": 0,
+      "LCOM4": 1,
+      "dependents": 2
+    },
+    {
+      "module": "lib/cors.ts",
+      "loc": 64,
+      "functions": 4,
+      "Ca": 1,
+      "Ce": 0,
+      "CeExt": 1,
+      "CBO": 2,
+      "entities": 0,
+      "entityList": [],
+      "I": 0,
+      "LCOM4": 1,
+      "dependents": 1
+    },
+    {
+      "module": "utils/date.ts",
+      "loc": 11,
+      "functions": 2,
+      "Ca": 1,
+      "Ce": 0,
+      "CeExt": 0,
+      "CBO": 1,
+      "entities": 0,
+      "entityList": [],
+      "I": 0,
+      "LCOM4": 2,
+      "dependents": 1
+    }
+  ],
+  "classLcom": {
+    "class": "InsufficientStockError",
+    "methods": 1,
+    "attributes": 3,
+    "P": 0,
+    "Q": 0,
+    "LCOM": 0
+  }
+}

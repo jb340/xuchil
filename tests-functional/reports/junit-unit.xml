@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="98" failures="0" errors="0" time="0.687021729">
+    <testsuite name="tests-functional/unit/auth-security.test.ts" timestamp="2026-11-28T20:30:06.172Z" hostname="codespaces-830887" tests="30" failures="0" errors="0" skipped="0" time="0.20423174">
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="POST /api/auth/login &gt; L1 · faltan credenciales → 400" time="0.014653759">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="POST /api/auth/login &gt; L2 · usuario inexistente → 401 genérico (no revela existencia)" time="0.007550807">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="POST /api/auth/login &gt; L3 · cuenta inactiva → 403" time="0.018389409">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="POST /api/auth/login &gt; L4 · frontera: trabajador temporal expirado hace 1 ms → 403" time="0.003066011">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="POST /api/auth/login &gt; L5 · frontera: temporal que expira en 1 min aún puede entrar → 200 y cookie httpOnly" time="0.01084825">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="POST /api/auth/login &gt; L6 · contraseña incorrecta → 401" time="0.00246146">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="POST /api/auth/login &gt; L7 · body no JSON → 500 controlado (debería ser 400: DEF-03)" time="0.002669891">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="lib/session (JWT HS256) &gt; J1 · encrypt/decrypt ida y vuelta conserva el payload" time="0.00733826">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="lib/session (JWT HS256) &gt; J2 · token manipulado (isAdmin:true sin firma válida) → null" time="0.004566409">
+            <system-out>
+Failed to verify session
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="lib/session (JWT HS256) &gt; J3 · token expirado → null; cookie vacía → null" time="0.00506503">
+            <system-out>
+Failed to verify session
+
+Failed to verify session
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="lib/session (JWT HS256) &gt; J4 · verifySession revoca si la cuenta o el trabajador fueron desactivados/expirados" time="0.004839649">
+            <system-out>
+Failed to validate session
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="lib/session (JWT HS256) &gt; J5 · getUser omite passwordHash y updateSession/deleteSession manejan la cookie" time="0.013179919">
+            <system-out>
+Failed to verify session
+
+Failed to verify session
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="proxy.ts (middleware de autorización) &gt; M1 · API protegida sin cookie → 401" time="0.003049529">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="proxy.ts (middleware de autorización) &gt; M2 · rutas públicas /api/health y /api/auth/* pasan sin cookie" time="0.003021567">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="proxy.ts (middleware de autorización) &gt; M3 · cookie con firma inválida → 401" time="0.003766868">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="proxy.ts (middleware de autorización) &gt; M4 · cookie válida → continúa" time="0.003411004">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="proxy.ts (middleware de autorización) &gt; M5 · página sin sesión → redirección a /login; /login es pública" time="0.003128507">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="proxy.ts (middleware de autorización) &gt; M6 · preflight OPTIONS → 204; CORS solo para orígenes en allowlist" time="0.003246747">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="proxy.ts (middleware de autorización) &gt; M7 · HALLAZGO SEC-01: el proxy no consulta isActive — un token de usuario desactivado sigue pasando" time="0.014848054">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U1 · sin sesión de admin → 403 en GET/POST/PUT" time="0.019422496">
+            <system-out>
+Failed to verify session
+
+Failed to verify session
+
+Failed to verify session
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U2 · nombre o correo vacío → 400" time="0.021574588">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U3 · correo duplicado (normalizado a minúsculas) → 409" time="0.003550444">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U4 · frontera: contraseña de 7 caracteres → 400" time="0.002481049">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U5 · frontera: contraseña de 8 caracteres → 201 con rol Producción por defecto" time="0.002863182">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U6 · sin contraseña y días = 0 → 400; días = 1 → temporal con contraseña generada" time="0.004333615">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U7 · PUT: convierte a temporal sumando días a la expiración vigente" time="0.003038772">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U8 · PUT: reactivar temporal expirado sin días → +7 días; a empleado limpia expiración" time="0.003761858">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U9 · PUT: userId ausente → 400; perfil inexistente → 404" time="0.003460937">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="/api/users (administración) &gt; U10 · GET admin lista usuarios sin passwordHash; error de BD → 500" time="0.003776746">
+        </testcase>
+        <testcase classname="tests-functional/unit/auth-security.test.ts" name="utils/responses &gt; R1 · serverError expone name/message de Error (SEC-02) y pasa otros valores tal cual" time="0.004430877">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests-functional/unit/consumption.test.ts" timestamp="2026-11-28T20:30:06.187Z" hostname="codespaces-830887" tests="13" failures="0" errors="0" skipped="0" time="0.060219931">
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U1 · sin reservas → no-op (no consulta unidades)" time="0.006170613">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U2 · consume 1.5 kg (=1500 g) FIFO: 1000 g del lote 1 + 500 g del lote 2" time="0.004933795">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U3 · cantidad real distinta a la reservada (300 g) se convierte a la unidad de la reserva (0.3 kg)" time="0.00400939">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U4 · frontera: requerido = libre + EPS/2 → se permite (tolerancia de punto flotante)" time="0.005515801">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U5 · frontera: requerido = libre + 1 g → InsufficientStockError con cifras en base" time="0.004476982">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U6 · reservas de OTRAS corridas protegen stock: 1000 g en mano, 600 g apartados → 500 g falla" time="0.003047646">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U7 · lotes sin unidad o en cero se omiten al descontar" time="0.006081987">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="consumeForStep &gt; U8 · valores no numéricos (NaN/null) se normalizan a 0 por toNumber" time="0.003343257">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="getRawMaterialAvailability &gt; A1 · normaliza existencias y reservas a unidad base y calcula disponible" time="0.003729348">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="getRawMaterialAvailability &gt; A2 · sin ids filtra materiales activos; factor 0 no divide" time="0.002734653">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="reserveNextSequence &gt; S1 · secuencia nueva → crea con initial+1 y devuelve initial" time="0.010094614">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="reserveNextSequence &gt; S2 · secuencia existente adelantada → usa nextValue" time="0.002212869">
+        </testcase>
+        <testcase classname="tests-functional/unit/consumption.test.ts" name="reserveNextSequence &gt; S3 · frontera: initial &gt; nextValue (SKUs creados a mano) → salta a initial" time="0.001872242">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests-functional/unit/order-status.test.ts" timestamp="2026-11-28T20:30:06.192Z" hostname="codespaces-830887" tests="12" failures="0" errors="0" skipped="0" time="0.154954936">
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Validación &gt; O1 · id no numérico → 400" time="0.026425344">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Validación &gt; O2 · JSON malformado → 400" time="0.010324442">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Validación &gt; O3 · estado fuera del enum → 400 con detalles" time="0.015826698">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Validación &gt; O4 · pedido inexistente → 404" time="0.009368075">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Validación &gt; O5 · pedido CANCELLED se trata como inexistente → 404" time="0.008142261">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Validación &gt; O6 · error en transacción → 500 sin filtrar detalles" time="0.017802802">
+            <system-err>
+Error updating order status: Error: deadlock
+    at [90m/workspaces/xuchil/tests-functional/[39munit/order-status.test.ts:51:43
+    at [90mfile:///workspaces/xuchil/tests-functional/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:155:11
+    at [90mfile:///workspaces/xuchil/tests-functional/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:752:26
+    at [90mfile:///workspaces/xuchil/tests-functional/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1897:20
+    at new Promise (&lt;anonymous&gt;)
+    at runWithTimeout [90m(file:///workspaces/xuchil/tests-functional/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1863:10[90m)[39m
+    at runTest [90m(file:///workspaces/xuchil/tests-functional/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1574:12[90m)[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+    at runSuite [90m(file:///workspaces/xuchil/tests-functional/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1729:8[90m)[39m
+    at runSuite [90m(file:///workspaces/xuchil/tests-functional/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1729:8[90m)[39m
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Entrega: descuento FIFO de lotes &gt; O7 · descuenta 3 del lote más antiguo y 2 del siguiente; registra movimientos OUT" time="0.011480051">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Entrega: descuento FIFO de lotes &gt; O8 · stock insuficiente: entrega parcial con advertencia (frontera: faltante = 1)" time="0.008376648">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Entrega: descuento FIFO de lotes &gt; O9 · cantidad 0 o lote vacío se omiten; etiqueta de respaldo con id de variante" time="0.012177859">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Entrega: descuento FIFO de lotes &gt; O10 · re-entregar un pedido ya DELIVERED no descuenta de nuevo (idempotencia)" time="0.01694312">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Reversión: DELIVERED → SCHEDULED restaura inventario &gt; O11 · suma de vuelta cada movimiento OUT y los elimina; limpia deliveredAt" time="0.00684579">
+        </testcase>
+        <testcase classname="tests-functional/unit/order-status.test.ts" name="Reversión: DELIVERED → SCHEDULED restaura inventario &gt; O12 · sin movimientos previos no ejecuta deleteMany" time="0.006014461">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests-functional/unit/process-run-finish.test.ts" timestamp="2026-11-28T20:30:06.197Z" hostname="codespaces-830887" tests="12" failures="0" errors="0" skipped="0" time="0.064335128">
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Validaciones y estados &gt; F1 · id no entero → 400" time="0.01193119">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Validaciones y estados &gt; F2 · corrida inexistente → 404" time="0.004597387">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Validaciones y estados &gt; F3 · algún paso incompleto → 400" time="0.006811008">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Validaciones y estados &gt; F4 · body ausente/JSON inválido es opcional; goodOutputQty=0 → no crea inventario" time="0.004482052">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Validaciones y estados &gt; F5 · excepción de BD → 500" time="0.004006505">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Ingreso a inventario de producto terminado &gt; F6 · sin empaque: crea ítem si no existe, lote y movimiento IN con la cantidad tal cual" time="0.006002151">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Ingreso a inventario de producto terminado &gt; F7 · con empaque: 1500 g en paquetes de 0.5 kg → floor(1500/500) = 3 piezas" time="0.008930491">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Ingreso a inventario de producto terminado &gt; F8 · frontera: 1499 g en paquetes de 500 g → 2 (se trunca, se pierde el remanente)" time="0.003479141">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Ingreso a inventario de producto terminado &gt; F9 · frontera: contentPerPackage = 0 se ignora y usa netContent de la variante" time="0.003715722">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Ingreso a inventario de producto terminado &gt; F10 · con empaque pero sin contenido ni netContent → se guarda la cantidad sin convertir" time="0.0027338">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Ingreso a inventario de producto terminado &gt; F11 · sin unidad de salida disponible no se registra inventario" time="0.002437427">
+        </testcase>
+        <testcase classname="tests-functional/unit/process-run-finish.test.ts" name="Ingreso a inventario de producto terminado &gt; F12 · DEFECTO DEF-01: una corrida COMPLETED puede finalizarse otra vez y duplica inventario" time="0.003238239">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests-functional/unit/step-executions.test.ts" timestamp="2026-11-28T20:30:06.201Z" hostname="codespaces-830887" tests="31" failures="0" errors="0" skipped="0" time="0.203279994">
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Validación de entrada (P1, P2, P5) &gt; C1 · stepId no numérico → 400 (P1=V)" time="0.013311936">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Validación de entrada (P1, P2, P5) &gt; C2 · acción fuera del dominio {start,pause,resume,finish} → 400 (P2=V)" time="0.009119063">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Validación de entrada (P1, P2, P5) &gt; C3 · paso inexistente → 404 (P5=V)" time="0.003969485">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Validación de entrada (P1, P2, P5) &gt; C4 · sin sesión: workerId = null por ?. y ?? (P3=null, P4=corto)" time="0.003434879">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Validación de entrada (P1, P2, P5) &gt; C5 · error inesperado de BD → 500 con detalle (P41=excepción)" time="0.003742783">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C6 · paso no PENDING → 400 (P7=V)" time="0.002158086">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C7 · corrida PLANNED: pasa a IN_PROGRESS, asigna startedAt y creador" time="0.010534874">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C8 · corrida PAUSED con pausa abierta: cierra la pausa, no reasigna startedAt del run" time="0.006637062">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C9 · corrida PAUSED sin pausa abierta: no intenta cerrar ninguna" time="0.005548542">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C10 · corrida ya IN_PROGRESS: no se actualiza la corrida" time="0.005463473">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C11 · body con materiales: solo se aceptan entradas con los 3 campos numéricos (P8–P16)" time="0.005051876">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C12 · body sin arreglo materials → actualByMaterial indefinido (P9=F)" time="0.005208645">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C13 · body JSON inválido es opcional → se ignora (P17=excepción)" time="0.005895642">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C14 · stock insuficiente → 409 con detalle (P18=excepción, P19=V)" time="0.025873601">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción start (P6–P19) &gt; C15 · otro error dentro de la transacción se relanza → 500 (P19=F)" time="0.007391711">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción resume (P20–P23) &gt; C16 · corrida no PAUSED → 400 (P21=V)" time="0.005715713">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción resume (P20–P23) &gt; C17 · paso no BLOCKED → 400 (P22=V)" time="0.004938353">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción resume (P20–P23) &gt; C18 · sin pausa activa → 404 (P23=V)" time="0.006859157">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción resume (P20–P23) &gt; C19 · reanudación correcta → IN_PROGRESS y pausa cerrada" time="0.005936503">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción pause (P24–P28) &gt; C20 · paso no IN_PROGRESS → 400 (P25=V)" time="0.002882488">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción pause (P24–P28) &gt; C21 · JSON inválido → 400 (P26=excepción)" time="0.003005818">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción pause (P24–P28) &gt; C22 · body que viola el esquema (reason numérico) → 400 (P27=V)" time="0.018764218">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción pause (P24–P28) &gt; C23 · corrida IN_PROGRESS → la pausa también pausa la corrida (P28=V)" time="0.003468711">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción pause (P24–P28) &gt; C24 · corrida ya PAUSED → solo registra la pausa (P28=F)" time="0.003245796">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción finish (P29–P40) — cálculo de duración neta &gt; C25 · estado PENDING no se puede finalizar → 400 (P31=V)" time="0.005308334">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción finish (P29–P40) — cálculo de duración neta &gt; C26 · IN_PROGRESS sin pausas: duración = 60 min (P32=F, P35 sin iteraciones)" time="0.003359578">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción finish (P29–P40) — cálculo de duración neta &gt; C27 · pausas: solapada (15 min), fuera de rango y sin endedAt → solo descuenta el solape (P36–P39)" time="0.003406976">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción finish (P29–P40) — cálculo de duración neta &gt; C28 · valor frontera: pausa que termina exactamente al iniciar (solape = 0) no descuenta (P39=F)" time="0.005420072">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción finish (P29–P40) — cálculo de duración neta &gt; C29 · finalizar desde BLOCKED cierra la pausa abierta y reanuda la corrida (P32=V, P33=V, P34=V)" time="0.004174621">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción finish (P29–P40) — cálculo de duración neta &gt; C30 · BLOCKED sin pausa abierta y corrida no pausada (P33=F, P34=F)" time="0.004737198">
+        </testcase>
+        <testcase classname="tests-functional/unit/step-executions.test.ts" name="Acción finish (P29–P40) — cálculo de duración neta &gt; C31 · paso sin startedAt: duración 0 (P38=F, P40=F)" time="0.005869791">
+        </testcase>
+    </testsuite>
+</testsuites>

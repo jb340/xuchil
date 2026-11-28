@@ -1,0 +1,18 @@
+{
+  "name": "xuchil-metrics-static",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint -c eslint.sonar.config.mjs --format json -o reports/eslint-sonar.json ../src || true",
+    "complexity": "node cfg-metrics.mjs",
+    "coupling": "node coupling-metrics.mjs",
+    "dup": "jscpd ../src --min-tokens 50 --reporters json,console --output reports/jscpd --format typescript,tsx",
+    "all": "npm run lint && npm run complexity && npm run coupling && npm run dup"
+  },
+  "devDependencies": {
+    "eslint-plugin-sonarjs": "3.0.5",
+    "jscpd": "4.0.5",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.46.0"
+  }
+}

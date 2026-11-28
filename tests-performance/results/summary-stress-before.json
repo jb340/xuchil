@@ -1,0 +1,58 @@
+{
+  "testid": "stress-before",
+  "duration_s": 335.2,
+  "total_requests": 15371,
+  "successful_transactions": 8250,
+  "throughput_R_req_s": 24.62,
+  "error_rate_pct": 46.324,
+  "http_req_failed_pct": 46.321,
+  "p95_ms": 5001.2,
+  "p90_ms": 5000.9,
+  "avg_ms": 3269.6,
+  "med_ms": 4416.9,
+  "max_ms": 5027.9,
+  "max_vus": 400,
+  "avg_payload_bytes_D": 31346,
+  "data_received_MB": 484.35,
+  "thresholds": {
+    "http_req_duration{name:health}": {
+      "p(95)<500": "FAIL"
+    },
+    "http_req_duration": {
+      "p(95)<500": "FAIL"
+    },
+    "http_req_duration{name:pending_runs}": {
+      "p(95)<500": "FAIL"
+    },
+    "non_2xx_rate": {
+      "rate<0.01": "FAIL"
+    },
+    "http_req_duration{name:products}": {
+      "p(95)<500": "FAIL"
+    },
+    "http_req_duration{name:units}": {
+      "p(95)<500": "FAIL"
+    },
+    "http_req_duration{name:inventory_item}": {
+      "p(95)<500": "FAIL"
+    },
+    "http_req_failed": {
+      "rate<0.01": "FAIL"
+    },
+    "http_req_duration{name:orders}": {
+      "p(95)<500": "FAIL"
+    },
+    "http_req_duration{name:lot_movements}": {
+      "p(95)<500": "FAIL"
+    }
+  },
+  "per_endpoint_p95_ms": {
+    "units": 5001.1,
+    "inventory_item": 5001.3,
+    "products": 5001.1,
+    "orders": 5001.3,
+    "lot_movements": 5001.2,
+    "health": 5001.2,
+    "pending_runs": 5001.2
+  }
+}
