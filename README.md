@@ -23,7 +23,7 @@ Reporte técnico formal de la auditoría del backend REST de **Xuchil** (Next.js
 | Cuello de botella | `GET /api/inventory/lots/:id/movements` | SCAN de 400 mil filas → índice compuesto; **63.5 ms → 4.0 ms (−93.7 %)** |
 | **Dictamen** | Calificación ISO 25010 ponderada | **3.3 / 5 — "suficientemente bueno" para piloto interno, NO listo para producción** ([ver §9](reporte/09-dictamen/README.md)) |
 
-## Índice del reporte
+## Índice
 
 | Punto | Sección | Contenido | Resultado clave |
 |---|---|---|---|
